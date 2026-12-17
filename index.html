@@ -78,7 +78,7 @@
             <button type="button" data-search-mode="rent" aria-pressed="true">Rent</button>
             <button type="button" data-search-mode="buy" aria-pressed="false">Buy</button>
           </div>
-          <div class="field"><label class="visually-hidden" for="hs-loc">City, ZIP code or address</label><input class="input" id="hs-loc" name="loc" type="search" placeholder="City, ZIP code or address" list="home-locs"></div>
+          <div class="field"><label class="visually-hidden" for="hs-loc">City, state, ZIP code or address</label><input class="input" id="hs-loc" name="loc" type="search" placeholder="City, state, ZIP code or address" list="home-locs"></div>
           <div class="form-grid two">
             <div class="field"><label for="hs-beds">Bedrooms</label><select class="select" id="hs-beds" name="beds"><option value="">Any</option><option value="1">1+</option><option value="2">2+</option><option value="3">3+</option></select></div>
             <div class="field"><label for="hs-max">Max price</label><select class="select" id="hs-max" name="max"><option value="">Any</option><option value="1250">$1,250</option><option value="1500">$1,500</option><option value="2000">$2,000</option><option value="2500">$2,500</option></select></div>
@@ -90,7 +90,7 @@
       <div class="grid grid-3" id="hero-new"></div>
     </div>
   </section>
-  <datalist id="home-locs"><option value="Columbus, OH"></option><option value="Atlanta, GA"></option><option value="Charlotte, NC"></option><option value="Dallas, TX"></option></datalist>
+  <datalist id="home-locs" data-places="all"></datalist>
 
   <section class="section" aria-labelledby="paths-title">
     <div class="container">
@@ -160,12 +160,7 @@
   <section class="section section-alt" aria-labelledby="areas-title">
     <div class="container">
       <div class="section-head"><p class="overline">Where to look</p><h2 id="areas-title">Browse by city</h2></div>
-      <div class="city-links">
-        <a href="/rent/?loc=Columbus%2C+OH"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#pin"/></svg>Columbus, OH</a>
-        <a href="/rent/?loc=Atlanta%2C+GA"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#pin"/></svg>Atlanta, GA</a>
-        <a href="/rent/?loc=Charlotte%2C+NC"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#pin"/></svg>Charlotte, NC</a>
-        <a href="/rent/?loc=Dallas%2C+TX"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#pin"/></svg>Dallas, TX</a>
-      </div>
+      <div class="city-links" data-city-links="8"></div>
     </div>
   </section>
 
@@ -273,6 +268,7 @@
 </footer>
 <!-- /@footer -->
 <script src="/assets/js/listings-data.js?v=d08beb7ac6"></script>
+<script src="/assets/js/places.js?v=299d0d1cc1"></script>
 <script>
 document.addEventListener("DOMContentLoaded", function () {
   const { $, $$, card } = window.Site;

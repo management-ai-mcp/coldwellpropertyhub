@@ -73,9 +73,9 @@
       </div>
       <div class="loc">
         <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#pin"/></svg>
-        <label class="visually-hidden" for="f-loc">City, ZIP code or address</label>
-        <input class="input" id="f-loc" name="loc" type="search" placeholder="City or ZIP code" autocomplete="off" list="loc-options">
-        <datalist id="loc-options"><option value="Columbus, OH"></option><option value="Atlanta, GA"></option><option value="Charlotte, NC"></option><option value="Dallas, TX"></option></datalist>
+        <label class="visually-hidden" for="f-loc">City, state, ZIP code or address</label>
+        <input class="input" id="f-loc" name="loc" type="search" placeholder="City, state or ZIP code" autocomplete="off" list="loc-options">
+        <datalist id="loc-options" data-places="auto"></datalist>
       </div>
       <div class="pop-wrap">
         <button class="chip-btn" type="button" aria-expanded="false" aria-controls="pop-price" data-pop>Price <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#chevron-down"/></svg></button>
@@ -241,6 +241,7 @@
 <!-- /@footer -->
 <script src="/assets/js/listings-data.js?v=d08beb7ac6"></script>
 <script src="/assets/js/map.js?v=3185f0a009" defer></script>
-<script src="/assets/js/search.js?v=ca48417b88" defer></script>
+<script src="/assets/js/places.js?v=299d0d1cc1" defer></script>
+<script src="/assets/js/search.js?v=2e5c07bde9" defer></script>
 </body>
 </html>

@@ -49,10 +49,7 @@
 
   function matches(l, s) {
     if (l.mode !== mode) return false;
-    if (s.loc) {
-      const hay = `${l.address} ${l.city} ${l.state} ${l.zip} ${l.city}, ${l.state}`.toLowerCase();
-      if (!s.loc.toLowerCase().split(/[\s,]+/).filter(Boolean).every((w) => hay.includes(w))) return false;
-    }
+    if (s.loc && !window.Places.match(l, s.loc)) return false;
     if (s.min && l.price < +s.min) return false;
     if (s.max && l.price > +s.max) return false;
     if (s.beds !== "" && l.beds < +s.beds) return false;
