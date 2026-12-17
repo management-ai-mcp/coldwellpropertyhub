@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- @head -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' http://localhost:8004 https://script.google.com https://script.googleusercontent.com https://tiles.openfreemap.org; worker-src blob:; frame-src https://my.matterport.com https://kuula.co https://www.youtube-nocookie.com; form-action 'self' https://script.google.com; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex" data-prelaunch>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="/assets/css/site.css?v=e3490ad463">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<script src="/assets/js/site.js?v=d5ecb9c64d" defer></script>
+<!-- /@head -->
+<script src="/assets/js/config.js?v=c5c7f45b44" defer></script>
+<script src="/assets/js/forms.js?v=fba3176e85" defer></script>
+<title>Rental application | Coldwell Banker Properties</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Apply for a Coldwell Banker Properties rental home online.">
+</head>
+<body data-section="rent">
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="navbar">
+  <div class="container navbar-inner">
+    <a class="logo" href="/" aria-label="Coldwell Banker Properties home"><span class="wordmark"><span class="wm-top">Coldwell Banker</span><span class="wm-sub">Properties</span></span></a>
+    <div class="nav-actions" style="display:flex">
+      <a class="btn btn-ghost btn-sm" href="/contact/?topic=application">Help</a>
+      <a class="btn btn-outline btn-sm" href="#" id="save-exit">Exit<span class="hide-sm"> to the home</span></a>
+    </div>
+  </div>
+</header>
+<main id="main" class="container container-narrow">
+  <div class="apply-shell">
+    <div class="prop-strip" id="prop-strip"></div>
+    <p class="small muted" id="step-count" aria-live="polite"></p>
+    <ol class="stepper" id="stepper" aria-label="Application steps"></ol>
+
+    <form id="app-form" class="card stack" data-backend-form="application" novalidate>
+      <input class="visually-hidden" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <!-- Step 0: before you start -->
+      <section data-step="0" class="stack">
+        <h1 style="font-size:1.75rem">Before you start</h1>
+        <p class="muted">The application takes about 15 minutes in one sitting, so have your documents ready before you start. Every adult 18 or older who will live in the home sends their own application for this home.</p>
+        <div class="notice notice-warning" id="review-first"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#alert"/></svg><div class="stack" style="gap:.5rem">
+          <p><strong>Review the home fully before you apply</strong></p>
+          <p>Go through the property details, photos, floor plan and the property sheet, and take the 3D tour and any video tour. Because of rental demand, we may only be able to offer one in-person tour. If you miss it, you will rely on the online details and the 3D tour until move-in day.</p>
+          <p>You next see the home in person at the move-in inspection and key handover. That happens after your application is approved, the lease is signed and the move-in funds are paid.</p>
+          <p class="row" style="gap:.5rem 1rem"><a id="rf-tour" href="#"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#cube"/></svg> Take the 3D tour</a><a id="rf-sheet" href="#" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#file"/></svg> Download the property sheet (PDF)</a></p>
+          <label class="check small"><input type="checkbox" id="a-reviewed" name="reviewed" value="yes"> I have reviewed the property details and taken the available tours. I understand I may not get another in-person tour before move-in day.</label>
+          <p class="small" id="a-reviewed-err" role="alert" hidden style="color:var(--color-error)">Please confirm you have reviewed the home before you start.</p>
+        </div></div>
+        <div class="grid grid-2">
+          <div class="notice notice-neutral"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#file"/></svg><div><p><strong>Have these ready</strong></p><p>A photo ID, your last two pay stubs or other proof of income, your current landlord's contact details, and your free credit report (we show you where to get it).</p></div></div>
+          <div class="notice notice-neutral"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#card"/></svg><div><p><strong>No application fee</strong></p><p>Applying is free. Instead of paying for a credit check, you download your own free credit report and upload it.</p></div></div>
+        </div>
+        <div class="faq">
+          <div class="faq-item"><button type="button" aria-expanded="false" aria-controls="a-crit">Read the screening criteria<span class="plus"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#plus"/></svg></span></button>
+            <div class="answer" id="a-crit" hidden>Income of 3 times the rent from any lawful source, including housing vouchers (with a voucher, 3 times your share of the rent). A landlord reference, your payment history rather than a minimum credit score, and criminal history only after a conditional offer, assessed individually. The same rules apply to every applicant. <a href="/assets/docs/screening-criteria.pdf" target="_blank" rel="noopener">Read the full screening criteria (PDF)</a>.</div></div>
+        </div>
+        <div class="notice notice-info"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#info"/></svg><div><p>Need an accommodation to apply, such as a paper application, more time or help from someone you trust? <a href="/contact/?topic=accommodation">Tell us</a> and we will set it up.</p></div></div>
+      </section>
+
+      <!-- Step 1: your details -->
+      <section data-step="1" class="stack" hidden>
+        <h2>Your details</h2>
+        <div class="form-grid two">
+          <div class="field"><label for="a-first">First name</label><input class="input" id="a-first" name="first_name" autocomplete="given-name" required></div>
+          <div class="field"><label for="a-last">Last name</label><input class="input" id="a-last" name="last_name" autocomplete="family-name" required></div>
+          <div class="field"><label for="a-email">Email</label><input class="input" id="a-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="a-phone">Mobile phone</label><input class="input" id="a-phone" name="phone" type="tel" autocomplete="tel" required></div>
+          <div class="field"><label for="a-dob">Date of birth</label><input class="input" id="a-dob" name="date_of_birth" type="date" autocomplete="bday" required><span class="help">Used only to match your ID and credit report.</span></div>
+          <div class="field"><label for="a-move">Desired move-in date</label><input class="input" id="a-move" name="move_in_date" type="date" required></div>
+        </div>
+      </section>
+
+      <!-- Step 2: household -->
+      <section data-step="2" class="stack" hidden>
+        <h2>Who will live here</h2>
+        <div class="form-grid two">
+          <div class="field"><label for="a-adults">Adults 18 or older, including you</label><input class="input" id="a-adults" name="adults" type="number" min="1" value="1"><span class="help">Each adult gets their own application link.</span></div>
+          <div class="field"><label for="a-minors">People under 18</label><input class="input" id="a-minors" name="minors" type="number" min="0" value="0"><span class="help">Used only to check the occupancy limit set by local code.</span></div>
+        </div>
+        <fieldset class="fieldset"><legend>Pets</legend>
+          <label class="check"><input type="radio" name="pets" value="none" checked> No pets</label>
+          <label class="check"><input type="radio" name="pets" value="yes"> I have pets (type, weight and count on the next screen)</label>
+          <p class="small muted">Assistance animals are not pets. You can request one as an accommodation at any time, with no pet fee.</p>
+        </fieldset>
+      </section>
+
+      <!-- Step 3: income -->
+      <section data-step="3" class="stack" hidden>
+        <h2>Income</h2>
+        <p class="muted">Count all lawful income: wages, self-employment, benefits, support payments and housing vouchers.</p>
+        <div class="form-grid two">
+          <div class="field"><label for="a-src">Main source</label><select class="select" id="a-src" name="income_source"><option>Employment</option><option>Self-employment</option><option>Housing voucher</option><option>Benefits or retirement</option><option>Other</option></select></div>
+          <div class="field"><label for="a-inc">Monthly income before tax</label><input class="input" id="a-inc" name="monthly_income" inputmode="numeric" placeholder="$"></div>
+          <div class="field full"><label for="a-emp">Employer or payer name <span class="muted">(optional)</span></label><input class="input" id="a-emp" name="employer" autocomplete="organization"></div>
+        </div>
+        <label class="check"><input type="checkbox" name="other_income" value="yes"> I have another source of income to add</label>
+      </section>
+
+      <!-- Step 4: rental history -->
+      <section data-step="4" class="stack" hidden>
+        <h2>Where you live now</h2>
+        <div class="form-grid two">
+          <div class="field full"><label for="a-addr">Current address</label><input class="input" id="a-addr" name="current_address" autocomplete="street-address"></div>
+          <div class="field"><label for="a-since">Lived there since</label><input class="input" id="a-since" name="current_since" type="month"></div>
+          <div class="field"><label for="a-rent">Monthly rent <span class="muted">(if renting)</span></label><input class="input" id="a-rent" name="current_rent" inputmode="numeric" placeholder="$"></div>
+          <div class="field"><label for="a-ll">Landlord or manager name <span class="muted">(if renting)</span></label><input class="input" id="a-ll" name="landlord_name"></div>
+          <div class="field"><label for="a-llp">Landlord phone or email <span class="muted">(if renting)</span></label><input class="input" id="a-llp" name="landlord_contact"></div>
+        </div>
+      </section>
+
+      <!-- Step 5: documents -->
+      <section data-step="5" class="stack" hidden>
+        <h2>Documents</h2>
+        <div class="dropzone"><svg class="icon icon-lg" aria-hidden="true"><use href="/assets/icons.svg#upload"/></svg><p><strong>Photo ID</strong></p><p class="small muted">Driver's license, state ID or passport. PDF, JPG, PNG or HEIC, up to 10 MB.</p><label class="btn btn-outline btn-sm" for="a-id">Choose file or take a photo</label><input class="visually-hidden" id="a-id" name="photo_id" type="file" accept=".pdf,.jpg,.jpeg,.png,.heic" capture="environment"></div>
+        <div class="dropzone"><svg class="icon icon-lg" aria-hidden="true"><use href="/assets/icons.svg#upload"/></svg><p><strong>Proof of income</strong></p><p class="small muted">Last two pay stubs, an offer letter, a benefits letter or a voucher letter.</p><label class="btn btn-outline btn-sm" for="a-inc-doc">Choose files</label><input class="visually-hidden" id="a-inc-doc" name="income_documents" type="file" multiple accept=".pdf,.jpg,.jpeg,.png,.heic"></div>
+        <div class="dropzone"><svg class="icon icon-lg" aria-hidden="true"><use href="/assets/icons.svg#upload"/></svg><p><strong>Your credit report</strong></p>
+          <p class="small muted">Get it free at <a href="https://www.annualcreditreport.com/" target="_blank" rel="noopener">AnnualCreditReport.com</a>, the official free source. Choose one bureau (Equifax, Experian or TransUnion), download the full report as a PDF and upload it here unchanged. It must show your name and be dated within the last 30 days. Checking your own report does not lower your score.</p>
+          <p class="small muted">Have a credit score from your bank or card? Add a screenshot too. It is optional.</p>
+          <label class="btn btn-outline btn-sm" for="a-credit">Choose files</label><input class="visually-hidden" id="a-credit" name="credit_report" type="file" multiple accept=".pdf,.jpg,.jpeg,.png,.heic">
+          <p class="small muted">No credit history yet? Upload the page that says so. It is not a reason to decline.</p>
+        </div>
+        <p class="small muted"><svg class="icon" aria-hidden="true" style="display:inline;vertical-align:-3px"><use href="/assets/icons.svg#lock"/></svg> Files are encrypted and seen only by the people who review your application. They are deleted 90 days after you apply.</p>
+      </section>
+
+      <!-- Step 6: review and submit -->
+      <section data-step="6" class="stack" hidden>
+        <h2>Review and submit</h2>
+        <p class="muted">Check your answers. Use Back to change anything before you submit.</p>
+        <table class="cost-table">
+          <tbody>
+            <tr><th scope="row">Application fee</th><td>None</td></tr>
+          </tbody>
+        </table>
+        <label class="check small"><input type="checkbox" name="authorization" value="yes" required> I authorize Coldwell Banker Properties to verify the information and documents I gave, including contacting my employer and current landlord.</label>
+        <label class="check small"><input type="checkbox" name="credit_attestation" value="yes" required> The credit report I uploaded is the unedited file I downloaded.</label>
+        <label class="check small"><input type="checkbox" name="truth_attestation" value="yes" required> The information I gave is true and complete.</label>
+        <p class="small" data-form-error hidden tabindex="-1" role="alert"></p>
+      </section>
+
+      <!-- Done -->
+      <section data-step="7" class="stack" hidden tabindex="-1" id="done">
+        <div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg></div>
+        <h2>Application received</h2>
+        <p class="muted">Your application has been received and is being processed by the property manager. They will email you within 1 to 3 business days with a decision or a question. The landlord may also have questions or want to speak with you before deciding, often by phone. If so, we email you the next steps, so keep an eye on your inbox and spam folder.</p>
+        <p>Follow your application at any time in your account. Go to <a href="/account/">coldwellpropertyhub.com/account</a> and sign in with the email you applied with. We email you a sign-in link, so there is no password to set up.</p>
+        <ol class="steps">
+          <li><strong>Screening</strong><span class="muted">We check your ID, income, rental history and credit report.</span></li>
+          <li><strong>Review</strong><span class="muted">The manager compares the results with the written criteria. The landlord may ask to speak with you, and we email you the steps if so.</span></li>
+          <li><strong>Decision by email</strong><span class="muted">Then you sign the lease and pay the move-in funds. Your tenant account shows your payments, repairs and documents.</span></li>
+        </ol>
+      </section>
+
+      <p class="small form-error" id="step-error" role="alert" tabindex="-1" hidden></p>
+      <div class="row" style="justify-content:space-between;border-top:1px solid var(--color-border);padding-top:1.25rem" id="nav-row">
+        <button class="btn btn-ghost" type="button" id="back-btn">Back</button>
+        <button class="btn btn-primary" type="submit" id="next-btn">Start your application</button>
+      </div>
+    </form>
+  </div>
+</main>
+<footer class="footer" style="padding:2rem 0">
+  <div class="container small row"><span class="eho"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#eho"/></svg>Equal Housing Opportunity</span><span>Need an accommodation? <a href="/contact/?topic=accommodation">Tell us</a>.</span></div>
+</footer>
+<script src="/assets/js/listings-data.js?v=6509ae4739"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const { $, $$, icon, money } = window.Site;
+  const params = new URLSearchParams(location.search);
+  const id = params.get("id") || "SMP-1001";
+  const l = window.LISTINGS.find((x) => x.id === id && x.mode === "rent") || window.LISTINGS[0];
+  $("#prop-strip").innerHTML = `<div class="ph t1">${icon("camera")}</div><div><p><strong>${l.address}, ${l.city}, ${l.state}</strong></p><p class="small muted">${money(l.price)}/mo · ${l.beds === 0 ? "Studio" : l.beds + " bd"} · ${l.baths} ba · <a href="/listing/?id=${l.id}">View home</a></p></div>`;
+  $("#save-exit").href = `/listing/?id=${l.id}`;
+  $("#rf-tour").href = `/listing/?id=${l.id}#tours`;
+  $("#rf-sheet").href = `/listing/sheet/?id=${l.id}`;
+  const names = ["Before you start", "Your details", "Household", "Income", "Rental history", "Documents", "Review and submit"];
+  // Local review only, ignored on the live site: ?preview=done opens the "Application received" screen,
+  // and "Submit application" sends a test to the review lab, then shows that screen.
+  const local = ["localhost", "127.0.0.1"].includes(location.hostname);
+  let step = local && params.get("preview") === "done" ? 7 : 0;
+  function render() {
+    $$("[data-step]").forEach((s) => { s.hidden = +s.dataset.step !== step; });
+    $("#stepper").innerHTML = names.slice(1).map((n, i) => {
+      const k = i + 1;
+      const cls = k < step ? "done" : "";
+      return `<li class="${cls}" ${k === step ? 'aria-current="step"' : ""}><span class="dot">${k < step ? icon("check") : k}</span>${n}</li>`;
+    }).join("");
+    $("#stepper").hidden = step === 0 || step === 7;
+    $("#step-count").textContent = step > 0 && step < 7 ? `Step ${step} of 6: ${names[step]}` : "";
+    $("#back-btn").hidden = step === 0;
+    $("#step-error").hidden = true;
+    $("#nav-row").hidden = step === 7;
+    $("#next-btn").textContent = step === 0 ? "Start your application" : step === 6 ? "Submit application" : "Save and continue";
+    const h = $(`[data-step="${step}"] h1, [data-step="${step}"] h2`);
+    if (h && step) { h.setAttribute("tabindex", "-1"); h.focus(); }
+  }
+  $("#app-form").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    if (step === 0 && !$("#a-reviewed").checked) { $("#a-reviewed-err").hidden = false; $("#a-reviewed").focus(); return; }
+    $("#a-reviewed-err").hidden = true;
+    // Check this step before moving on. On the last step, check every step, and go back to any that has a gap.
+    const form = $("#app-form");
+    const fieldsOf = (k) => Array.from($(`[data-step="${k}"]`).querySelectorAll("input, select, textarea"));
+    const firstBad = (k) => fieldsOf(k).find((field) => !field.checkValidity());
+    let badStep = 0;
+    for (let k = step === 6 ? 1 : step; k <= step && step > 0; k++) { if (firstBad(k)) { badStep = k; break; } }
+    if (badStep) {
+      form.classList.add("was-checked");
+      const jumped = badStep !== step;
+      if (jumped) { step = badStep; render(); }
+      const bad = firstBad(badStep);
+      const message = $("#step-error");
+      message.textContent = badStep === 6 ? "Tick all three boxes to confirm, then press Submit application."
+        : jumped ? "This step has an answer missing. Fix the one outlined in red, then continue to the last step and submit."
+        : "Answer the questions outlined in red to continue.";
+      message.hidden = false;
+      bad.scrollIntoView({ block: "center" });
+      bad.reportValidity();
+      return;
+    }
+    $("#step-error").hidden = true;
+    if (step === 6 && local) {
+      // Local test: send to the review lab's account on port 8004, never to the live backend.
+      const button = $("#next-btn");
+      const values = Object.fromEntries(new FormData($("#app-form")).entries());
+      button.disabled = true; button.textContent = "Sending...";
+      let note;
+      try {
+        const response = await fetch("http://localhost:8004/lab/apply", { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" },
+          body: JSON.stringify({ first_name: values.first_name, last_name: values.last_name, email: values.email, listing_id: l.id, listing_address: `${l.address}, ${l.city}, ${l.state} ${l.zip}` }) });
+        const result = await response.json();
+        if (!result.ok) throw new Error(result.error || "not sent");
+        note = `Local test sent to the review lab as ${result.reference}. Nothing went to the live office. <a href="/review/app/?signin=${encodeURIComponent(values.email.trim())}">Open the account as this applicant</a> or <a href="http://localhost:8004/lab/sheet#application">see the row in the Sheet</a>.`;
+      } catch (err) {
+        note = `Local preview. The test was not sent (${err.message === "Bad email" ? "enter a valid email on the Your details step" : "start the review lab on port 8004"}).`;
+      } finally { button.disabled = false; button.textContent = "Submit application"; }
+      step = 7; render();
+      $("#done").insertAdjacentHTML("afterbegin", `<div class="notice notice-warning small"><p>${note}</p></div>`);
+      $("#done").focus();
+      return;
+    }
+    if (step === 6) {
+      await window.SiteForms.submit($("#app-form"), {
+        form: "application",
+        extra: { listing_id: l.id, listing_address: `${l.address}, ${l.city}, ${l.state} ${l.zip}` },
+        button: $("#next-btn"),
+        onSuccess: () => { step = 7; render(); $("#done").focus(); }
+      });
+      return;
+    }
+    step = Math.min(step + 1, 6); render();
+  });
+  $("#back-btn").addEventListener("click", () => { step = Math.max(step - 1, 0); render(); });
+  // Take the step message away once the outlined answers on this step are filled in.
+  ["input", "change"].forEach((type) => $("#app-form").addEventListener(type, () => {
+    const section = $(`[data-step="${step}"]`);
+    if (section && !Array.from(section.querySelectorAll("input, select, textarea")).some((field) => !field.checkValidity())) $("#step-error").hidden = true;
+  }));
+  render();
+});
+</script>
+</body>
+</html>

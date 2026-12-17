@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- @head -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' http://localhost:8004 https://script.google.com https://script.googleusercontent.com https://tiles.openfreemap.org; worker-src blob:; frame-src https://my.matterport.com https://kuula.co https://www.youtube-nocookie.com; form-action 'self' https://script.google.com; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex" data-prelaunch>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="/assets/css/site.css?v=e3490ad463">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<script src="/assets/js/site.js?v=d5ecb9c64d" defer></script>
+<!-- /@head -->
+<title>Your account | Coldwell Banker Properties</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="/account/app.css">
+<script src="/assets/js/config.js?v=c5c7f45b44" defer></script>
+<script src="/account/app.js" defer></script>
+</head>
+<body class="acct">
+<header class="a-topbar">
+  <div class="a-topbar-inner">
+    <a class="a-wordmark" href="/">COLDWELL BANKER<small>PROPERTIES</small></a>
+    <button class="a-btn a-btn-ghost" type="button" id="sign-out" hidden>Sign out</button>
+  </div>
+  <nav class="a-tabs" id="tabs" aria-label="Account sections" hidden>
+    <a href="#home">Home</a>
+    <a href="#application" data-for="applicant">Application</a>
+    <a href="#payments" data-for="tenant">Payments</a>
+    <a href="#documents">Documents</a>
+    <a href="#repairs" data-for="tenant">Repairs</a>
+    <a href="#notices" data-for="tenant">Notices</a>
+  </nav>
+</header>
+
+<main id="main" tabindex="-1">
+  <p class="a-muted" id="loading">Loading your account…</p>
+
+  <!-- Signed out -->
+  <section class="a-auth-card" id="signin" hidden>
+    <h1>Sign in</h1>
+    <p class="a-muted">Enter the email you used to apply or the one on your lease. We will email you a link to sign in. No password needed.</p>
+    <form id="signin-form" novalidate>
+      <div class="a-field"><label for="signin-email">Email</label><input id="signin-email" type="email" autocomplete="email" required></div>
+      <p class="a-notice a-notice-error" id="signin-error" role="alert" hidden></p>
+      <button class="a-btn a-btn-primary a-btn-block" type="submit">Email me a sign-in link</button>
+    </form>
+    <div id="signin-sent" hidden tabindex="-1">
+      <p class="a-notice a-notice-success">If that email has an account, a sign-in link is on its way. It works once and expires in 15 minutes.</p>
+      <p class="a-small a-muted">No email after a few minutes? Check spam, or write to <a href="mailto:info@coldwellpropertyhub.com">info@coldwellpropertyhub.com</a>.</p>
+    </div>
+  </section>
+
+  <!-- Signed in -->
+  <section id="view-home" data-view hidden></section>
+  <section id="view-application" data-view hidden></section>
+  <section id="view-payments" data-view hidden></section>
+  <section id="view-repairs" data-view hidden></section>
+  <section id="view-notices" data-view hidden></section>
+  <section id="view-documents" data-view hidden></section>
+</main>
+</body>
+</html>

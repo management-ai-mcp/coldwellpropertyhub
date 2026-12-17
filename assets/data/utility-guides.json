@@ -1,0 +1,42 @@
+[
+  {
+    "city": "Bakersfield",
+    "state": "CA",
+    "url": "/utilities/bakersfield-ca/"
+  },
+  {
+    "city": "Fresno",
+    "state": "CA",
+    "url": "/utilities/fresno-ca/"
+  },
+  {
+    "city": "Los Angeles",
+    "state": "CA",
+    "url": "/utilities/los-angeles-ca/"
+  },
+  {
+    "city": "Oakland",
+    "state": "CA",
+    "url": "/utilities/oakland-ca/"
+  },
+  {
+    "city": "Sacramento",
+    "state": "CA",
+    "url": "/utilities/sacramento-ca/"
+  },
+  {
+    "city": "San Diego",
+    "state": "CA",
+    "url": "/utilities/san-diego-ca/"
+  },
+  {
+    "city": "San Francisco",
+    "state": "CA",
+    "url": "/utilities/san-francisco-ca/"
+  },
+  {
+    "city": "San Jose",
+    "state": "CA",
+    "url": "/utilities/san-jose-ca/"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "SMP-1001",
+    "address": "1201 Sample Ave, Columbus, OH 43201",
+    "rent_cents": 185000,
+    "deposit_cents": 185000,
+    "beds": 3,
+    "pets": "Up to 2 pets. $300 pet deposit, $35/mo pet rent."
+  },
+  {
+    "id": "SMP-1002",
+    "address": "88 Sample St, Unit 2B, Columbus, OH 43215",
+    "rent_cents": 132500,
+    "deposit_cents": 132500,
+    "beds": 1,
+    "pets": "Cats only. $250 pet deposit."
+  },
+  {
+    "id": "SMP-1003",
+    "address": "415 Sample Ct, Columbus, OH 43214",
+    "rent_cents": 215000,
+    "deposit_cents": 215000,
+    "beds": 3,
+    "pets": "Dogs under 50 lb. $35/mo pet rent."
+  },
+  {
+    "id": "SMP-1004",
+    "address": "2200 Sample Blvd, Unit 410, Atlanta, GA 30308",
+    "rent_cents": 109500,
+    "deposit_cents": 80000,
+    "beds": 0,
+    "pets": "No pets. Assistance animals are not pets and are always considered."
+  },
+  {
+    "id": "SMP-1005",
+    "address": "731 Sample Ln, Atlanta, GA 30316",
+    "rent_cents": 169500,
+    "deposit_cents": 169500,
+    "beds": 3,
+    "pets": "Up to 2 pets. $35/mo pet rent each."
+  },
+  {
+    "id": "SMP-1006",
+    "address": "19 Sample Way, Charlotte, NC 28205",
+    "rent_cents": 229500,
+    "deposit_cents": 229500,
+    "beds": 4,
+    "pets": "Up to 2 pets. $400 pet deposit."
+  },
+  {
+    "id": "SMP-1007",
+    "address": "500 Sample Pl, Unit 7, Charlotte, NC 28203",
+    "rent_cents": 157500,
+    "deposit_cents": 157500,
+    "beds": 2,
+    "pets": "One pet under 30 lb."
+  },
+  {
+    "id": "SMP-1008",
+    "address": "2640 Sample Dr, Dallas, TX 75228",
+    "rent_cents": 199500,
+    "deposit_cents": 199500,
+    "beds": 3,
+    "pets": "Up to 2 pets. Breed limits follow the insurer's list."
+  },
+  {
+    "id": "SMP-1009",
+    "address": "1415 Sample Rd, Unit 112, Dallas, TX 75204",
+    "rent_cents": 145000,
+    "deposit_cents": 50000,
+    "beds": 2,
+    "pets": "Up to 2 pets. $25/mo pet rent."
+  }
+]

@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- @head -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' http://localhost:8004 https://script.google.com https://script.googleusercontent.com https://tiles.openfreemap.org; worker-src blob:; frame-src https://my.matterport.com https://kuula.co https://www.youtube-nocookie.com; form-action 'self' https://script.google.com; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex" data-prelaunch>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="/assets/css/site.css?v=e3490ad463">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<script src="/assets/js/site.js?v=d5ecb9c64d" defer></script>
+<!-- /@head -->
+<title>Homes for rent | Coldwell Banker Properties</title>
+<meta name="description" content="Search houses, apartments, townhomes and condos for rent in 10 states. Filter by price, bedrooms, pets and move-in date.">
+<link rel="canonical" href="https://coldwellpropertyhub.com/rent/">
+</head>
+<body data-section="rent" data-mode="rent">
+<!-- @header -->
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="navbar">
+  <div class="container navbar-inner">
+    <a class="logo" href="/" aria-label="Coldwell Banker Properties home"><span class="wordmark"><span class="wm-top">Coldwell Banker</span><span class="wm-sub">Properties</span></span></a>
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="/rent/" data-section="rent" aria-current="page">Rent</a></li>
+        <li><a href="/buy/" data-section="buy">Buy</a></li>
+        <li><a href="/blog/" data-section="blog">Resources</a></li>
+        <li><a href="/about/" data-section="about">About</a></li>
+        <li><a href="/owners/" data-section="owners">For owners</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="nav-signin" href="/signin/">Sign in</a>
+      <a class="btn btn-primary btn-sm nav-cta" href="/rent/">Search homes</a>
+      <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" data-menu-open><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#menu"/></svg></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-menu" id="mobile-menu" hidden>
+  <div class="mobile-menu-head">
+    <a class="logo" href="/"><span class="wordmark"><span class="wm-top">Coldwell Banker</span><span class="wm-sub">Properties</span></span></a>
+    <button class="icon-btn" type="button" aria-label="Close menu" data-menu-close><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#x"/></svg></button>
+  </div>
+  <nav aria-label="Mobile">
+    <ul>
+      <li><a href="/rent/">Homes for rent</a></li>
+      <li><a href="/buy/">Homes for sale</a></li>
+      <li><a href="/blog/">Resources</a></li>
+      <li><a href="/verify/">Verify a listing</a></li>
+      <li><a href="/about/">About</a></li>
+      <li><a href="/contact/">Contact</a></li>
+      <li><a href="/owners/">For owners</a></li>
+    </ul>
+  </nav>
+  <div class="stack">
+    <a class="btn btn-primary btn-block" href="/rent/">Search homes</a>
+    <a class="btn btn-outline btn-block" href="/signin/">Sign in</a>
+    <a class="btn btn-ghost btn-block" href="/contact/">Contact us</a>
+  </div>
+</div>
+<!-- /@header -->
+<!-- @search -->
+<div class="search-bar">
+  <div class="container">
+    <form class="filters" id="filters" role="search" aria-label="Search homes">
+      <div class="segmented" aria-label="Rent or buy">
+        <a href="/rent/" data-mode-link="rent">Rent</a>
+        <a href="/buy/" data-mode-link="buy">Buy</a>
+      </div>
+      <div class="loc">
+        <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#pin"/></svg>
+        <label class="visually-hidden" for="f-loc">City, ZIP code or address</label>
+        <input class="input" id="f-loc" name="loc" type="search" placeholder="City or ZIP code" autocomplete="off" list="loc-options">
+        <datalist id="loc-options"><option value="Columbus, OH"></option><option value="Atlanta, GA"></option><option value="Charlotte, NC"></option><option value="Dallas, TX"></option></datalist>
+      </div>
+      <div class="pop-wrap">
+        <button class="chip-btn" type="button" aria-expanded="false" aria-controls="pop-price" data-pop>Price <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#chevron-down"/></svg></button>
+        <div class="popover" id="pop-price" hidden>
+          <div class="form-grid two">
+            <div class="field"><label for="f-min">Minimum</label><select class="select" id="f-min" name="min"></select></div>
+            <div class="field"><label for="f-max">Maximum</label><select class="select" id="f-max" name="max"></select></div>
+          </div>
+        </div>
+      </div>
+      <div class="pop-wrap">
+        <button class="chip-btn" type="button" aria-expanded="false" aria-controls="pop-rooms" data-pop>Beds and baths <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#chevron-down"/></svg></button>
+        <div class="popover" id="pop-rooms" hidden>
+          <div class="fieldset"><span class="label" id="lbl-beds">Bedrooms</span><div class="pill-group" role="group" aria-labelledby="lbl-beds" data-pills="beds"><button type="button" data-v="">Any</button><button type="button" data-v="0">Studio+</button><button type="button" data-v="1">1+</button><button type="button" data-v="2">2+</button><button type="button" data-v="3">3+</button><button type="button" data-v="4">4+</button></div></div>
+          <div class="fieldset"><span class="label" id="lbl-baths">Bathrooms</span><div class="pill-group" role="group" aria-labelledby="lbl-baths" data-pills="baths"><button type="button" data-v="">Any</button><button type="button" data-v="1">1+</button><button type="button" data-v="1.5">1.5+</button><button type="button" data-v="2">2+</button><button type="button" data-v="3">3+</button></div></div>
+        </div>
+      </div>
+      <div class="pop-wrap">
+        <button class="chip-btn" type="button" aria-expanded="false" aria-controls="pop-type" data-pop>Home type <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#chevron-down"/></svg></button>
+        <div class="popover" id="pop-type" hidden>
+          <fieldset class="fieldset"><legend>Home type</legend>
+            <label class="check"><input type="checkbox" name="type" value="house"> House</label>
+            <label class="check"><input type="checkbox" name="type" value="apartment"> Apartment</label>
+            <label class="check"><input type="checkbox" name="type" value="townhome"> Townhome</label>
+            <label class="check"><input type="checkbox" name="type" value="condo"> Condo</label>
+          </fieldset>
+        </div>
+      </div>
+      <button class="chip-btn" type="button" id="more-btn" aria-controls="more-drawer" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#sliders"/></svg>More filters<span id="more-count"></span></button>
+    </form>
+    <div class="active-chips" id="active-chips" aria-label="Active filters"></div>
+  </div>
+</div>
+
+<div class="overlay" id="more-overlay" hidden></div>
+<div class="drawer" id="more-drawer" role="dialog" aria-modal="true" aria-labelledby="more-title" hidden>
+  <div class="drawer-head"><h2 id="more-title" class="h4" style="font-size:1.125rem">More filters</h2><button class="icon-btn" type="button" aria-label="Close filters" data-drawer-close><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#x"/></svg></button></div>
+  <div class="drawer-body">
+    <fieldset class="fieldset" data-rent-only><legend>Pets</legend>
+      <label class="check"><input type="checkbox" form="filters" name="cats" value="1"> Cats considered</label>
+      <label class="check"><input type="checkbox" form="filters" name="dogs" value="1"> Dogs considered</label>
+      <p class="small muted">Assistance animals are not pets. Every home considers them.</p>
+    </fieldset>
+    <div class="field" data-rent-only><label for="f-avail">Move in by</label><input class="input" id="f-avail" type="date" form="filters" name="avail"></div>
+    <div class="field" data-sale-only><label for="f-hoa">Maximum homeowners association fee</label><select class="select" id="f-hoa" form="filters" name="hoa"><option value="">Any</option><option value="0">No fee</option><option value="150">$150/mo</option><option value="300">$300/mo</option></select></div>
+    <div class="field" data-sale-only><label for="f-year">Built in or after</label><select class="select" id="f-year" form="filters" name="year"><option value="">Any year</option><option value="1980">1980</option><option value="2000">2000</option><option value="2010">2010</option></select></div>
+    <fieldset class="fieldset"><legend>Features</legend>
+      <label class="check"><input type="checkbox" form="filters" name="laundry" value="1"> Washer and dryer in unit</label>
+      <label class="check"><input type="checkbox" form="filters" name="garage" value="1"> Garage</label>
+      <label class="check"><input type="checkbox" form="filters" name="stepfree" value="1"> Step-free entry</label>
+    </fieldset>
+    <fieldset class="fieldset"><legend>Tours</legend>
+      <label class="check" data-sale-only><input type="checkbox" form="filters" name="tour3d" value="1"> Has a 3D tour</label>
+      <label class="check"><input type="checkbox" form="filters" name="video" value="1"> Has a video tour</label>
+      <p class="small muted" data-rent-only>Every rental has a 3D tour.</p>
+    </fieldset>
+    <div class="field"><label for="f-kw">Keywords</label><input class="input" id="f-kw" type="text" form="filters" name="kw" placeholder="For example: fenced yard"></div>
+  </div>
+  <div class="drawer-foot"><button class="btn btn-ghost" type="button" data-clear>Clear all</button><button class="btn btn-primary" type="button" data-drawer-close id="drawer-show">Show homes</button></div>
+</div>
+
+<main id="main" class="container">
+  <div class="results-head">
+    <div>
+      <h1 id="results-title">Homes for rent</h1>
+      <p class="small muted" id="results-count" aria-live="polite">Loading homes</p>
+    </div>
+    <div class="row">
+      <label class="visually-hidden" for="f-sort">Sort by</label>
+      <select class="select chip-btn" id="f-sort" form="filters" name="sort">
+        <option value="new">Newest</option>
+        <option value="price-asc">Price, low to high</option>
+        <option value="price-desc">Price, high to low</option>
+        <option value="avail">Available soonest</option>
+        <option value="size">Largest</option>
+      </select>
+      <div class="segmented" role="group" aria-label="View">
+        <button type="button" data-view="list" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#list"/></svg>&nbsp;List</button>
+        <button type="button" data-view="split" aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#map"/></svg>&nbsp;Map</button>
+      </div>
+    </div>
+  </div>
+  <div class="results-layout" id="results" data-view="split">
+    <div class="results-list" id="results-list"></div>
+    <div class="mapbox" id="mapbox" role="region" aria-label="Map of results">
+      <p class="map-fallback" hidden>The map could not load in this browser. The list shows every matching home.</p>
+    </div>
+  </div>
+</main>
+<section class="section section-alt">
+  <div class="container two-path">
+    <div class="path-card"><h2 style="font-size:1.5rem">Not found the right home yet?</h2><p class="muted">New homes are added every week. Widen your filters, try a nearby city, or check back soon.</p><div><button class="btn btn-primary" type="button" data-clear>Clear all filters</button></div></div>
+    <div class="path-card"><h2 style="font-size:1.5rem">Is a listing real?</h2><p class="muted">Check any Coldwell Banker Properties listing ID before you tour or pay anything.</p><div><a class="btn btn-outline" href="/verify/">Verify a listing</a></div></div>
+  </div>
+</section>
+<!-- /@search -->
+<!-- @footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="stack">
+        <a class="logo" href="/"><span class="wordmark"><span class="wm-top">Coldwell Banker</span><span class="wm-sub">Properties</span></span></a>
+        <p>Homes for rent and for sale in California, Texas, New York, Florida, Pennsylvania, Illinois, Ohio, North Carolina, Georgia and New Jersey. We confirm every home is real and available before we list it, and you can apply and track everything online.</p>
+        <p><a href="mailto:info@coldwellpropertyhub.com">info@coldwellpropertyhub.com</a><br><a href="https://www.google.com/maps/search/?api=1&amp;query=1855+Gateway+Blvd+Ste+670+Concord+CA+94520" rel="noopener">1855 Gateway Blvd, Ste 670, Concord, CA 94520</a><br>Monday to Friday, 9:00 AM to 5:30 PM</p>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <h2>Renters</h2>
+          <ul>
+            <li><a href="/rent/">Homes for rent</a></li>
+            <li><a href="/buy/">Homes for sale</a></li>
+            <li><a href="/apply/">How to apply</a></li>
+            <li><a href="/verify/">Verify a listing</a></li>
+            <li><a href="/utilities/">Set up utilities</a></li>
+            <li><a href="/signin/#tenant">Rent payment details</a></li>
+            <li><a href="/signin/#tenant">Report a repair</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Owners</h2>
+          <ul>
+            <li><a href="/owners/">Property management</a></li>
+            <li><a href="/owners/#self-manage">Self-manage with our help</a></li>
+            <li><a href="/owners/#analysis">Get a rental analysis</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Company</h2>
+          <ul>
+            <li><a href="/about/">About us</a></li>
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/careers/">Careers</a></li>
+            <li><a href="/contact/">Contact us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="/legal/fair-housing/">Fair housing</a></li>
+            <li><a href="/legal/privacy/">Privacy policy</a></li>
+            <li><a href="/legal/terms/">Terms of use</a></li>
+            <li><a href="/legal/accessibility/">Accessibility</a></li>
+            <li><a href="/legal/state-notices/">State notices</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <div class="row">
+        <span class="eho"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#eho"/></svg>Equal Housing Opportunity</span>
+        <span>Coldwell Banker Properties is licensed in California, Texas, New York, Florida, Pennsylvania, Illinois, Ohio, North Carolina, Georgia and New Jersey. Licenses: California #00616212, Texas #590914-BB, New York #10311209753, Florida #CQ247822, Pennsylvania #RB-067335, Illinois #478027383, Ohio #REC.2008002470, North Carolina #C26002, Georgia #H-59730, New Jersey #0016569.</span>
+      </div>
+      <p>Each office is independently owned and operated.</p>
+      <p>We do business in accordance with the federal Fair Housing Act and state and local fair housing laws. Need an accommodation? <a href="/contact/?topic=accommodation">Tell us</a>.</p>
+      <div class="row">
+        <span>&copy; <span data-year>2026</span> Coldwell Banker Properties. All rights reserved.</span>
+        <a href="https://www.trec.texas.gov/forms/consumer-protection-notice">Texas Real Estate Commission Consumer Protection Notice</a>
+        <a href="https://dos.ny.gov/fair-housing-notice">New York State Fair Housing Notice</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<!-- /@footer -->
+<script src="/assets/js/listings-data.js?v=6509ae4739"></script>
+<script src="/assets/js/map.js?v=3185f0a009" defer></script>
+<script src="/assets/js/search.js?v=c9b574cb9f" defer></script>
+</body>
+</html>

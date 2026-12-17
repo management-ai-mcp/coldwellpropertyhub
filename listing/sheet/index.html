@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- @head -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' http://localhost:8004 https://script.google.com https://script.googleusercontent.com https://tiles.openfreemap.org; worker-src blob:; frame-src https://my.matterport.com https://kuula.co https://www.youtube-nocookie.com; form-action 'self' https://script.google.com; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex" data-prelaunch>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="/assets/css/site.css?v=e3490ad463">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<script src="/assets/js/site.js?v=d5ecb9c64d" defer></script>
+<!-- /@head -->
+<title>Property sheet | Coldwell Banker Properties</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Printable property sheet with photos, features, costs and the floor plan.">
+<style>
+  .sheet { max-width: 8.5in; margin: 0 auto; padding: 2rem 1rem 3rem; }
+  .sheet-bar { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
+  .sheet-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; border-bottom: 2px solid var(--color-primary); padding-bottom: 1rem; margin-bottom: 1.25rem; }
+  .sheet h1 { font-size: 1.5rem; margin: .25rem 0; }
+  .sheet h2 { font-size: 1.05rem; margin: 1.25rem 0 .5rem; }
+  .sheet-photos { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; }
+  .sheet-photos .ph { aspect-ratio: 4 / 3; border-radius: 8px; min-height: 0; }
+  .sheet-photos .ph:first-child { grid-column: span 2; grid-row: span 2; aspect-ratio: auto; }
+  .sheet-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 2rem; }
+  .sheet table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+  .sheet th, .sheet td { text-align: left; padding: .35rem 0; border-bottom: 1px solid var(--color-border); vertical-align: top; }
+  .sheet td { text-align: right; }
+  .sheet ul { margin: 0; padding-left: 1.1rem; font-size: .9rem; columns: 2; }
+  .sheet .plan { aspect-ratio: 16 / 7; border-radius: 8px; }
+  .sheet-foot { margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--color-border); font-size: .8rem; color: var(--color-text-muted); }
+  @media (max-width: 640px) { .sheet-cols { grid-template-columns: 1fr; } .sheet ul { columns: 1; } }
+  @media print {
+    @page { size: letter; margin: 0.5in; }
+    body { background: #fff; }
+    .no-print { display: none !important; }
+    .sheet { padding: 0; max-width: none; }
+    .sheet-cols { grid-template-columns: 1fr 1fr; }
+    .sheet section, .sheet-photos { break-inside: avoid; }
+    .ph { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+</style>
+</head>
+<body data-section="rent">
+<main id="main" class="sheet">
+  <div class="sheet-bar no-print">
+    <a href="#" id="back-link" class="small"><svg class="icon" aria-hidden="true" style="transform:rotate(180deg)"><use href="/assets/icons.svg#chevron-right"/></svg> Back to the listing</a>
+    <button class="btn btn-primary btn-sm" type="button" onclick="window.print()"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#file"/></svg>Save as PDF</button>
+  </div>
+  <p class="small muted no-print" style="margin-bottom:1.5rem">Save as PDF opens your browser's print window. Choose "Save as PDF" as the printer to keep a copy.</p>
+  <div id="sheet"><p>Loading…</p></div>
+</main>
+<script src="/assets/js/listings-data.js?v=6509ae4739"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const { icon, money, fmtDate, esc } = window.Site;
+  const id = new URLSearchParams(location.search).get("id");
+  const l = (window.LISTINGS || []).find((x) => x.id === id);
+  const root = document.getElementById("sheet");
+  if (!l) { root.innerHTML = '<p>We could not find that listing. <a href="/rent/">Search homes</a></p>'; return; }
+  const rent = l.mode === "rent";
+  const full = `${l.address}, ${l.city}, ${l.state} ${l.zip}`;
+  const url = `${location.origin}/listing/?id=${l.id}`;
+  document.title = `${l.address} property sheet | Coldwell Banker Properties`;
+  document.getElementById("back-link").href = `/listing/?id=${l.id}`;
+  const rooms = ["Front exterior", "Living room", "Kitchen", "Primary bedroom", "Bathroom", "Second bedroom", "Back yard"];
+  const tones = ["t1", "t2", "t3", "t4"];
+  const facts = [["Home type", l.typeLabel], ["Bedrooms", l.beds === 0 ? "Studio" : l.beds], ["Bathrooms", l.baths], ["Size", l.sqft.toLocaleString("en-US") + " sq ft"], ["Year built", l.year], ["Parking", l.parking], ["Laundry", l.laundry], ["Heating and cooling", `${l.heating}, ${l.cooling}`]];
+  if (rent) facts.push(["Available", fmtDate(l.available).replace("Available ", "")], ["Lease length", l.leaseTerm], ["Pets", l.pets.note], ["Utilities", l.utilities]);
+  const costs = rent
+    ? [["Monthly rent", money(l.price)], ["Security deposit (refundable)", money(l.deposit)], ["Application fee", "None"], ["Due before you get the keys", money(l.price + l.deposit)]]
+    : [["List price", money(l.price)], ["Homeowners association fee", l.hoa ? money(l.hoa) + "/mo" : "None"], ["Property tax (last year)", money(l.tax) + "/yr"]];
+  const tours = [l.tour3d ? "3D tour" : "", l.video ? "video tour" : "", "floor plan"].filter(Boolean).join(", ");
+  const row = ([k, v]) => `<tr><th scope="row">${k}</th><td>${esc(v)}</td></tr>`;
+  root.innerHTML = `
+    <div class="sheet-head">
+      <div>
+        <p class="overline">${rent ? "For rent" : "For sale"} · Listing ID ${l.id}</p>
+        <h1>${esc(full)}</h1>
+        <p class="price" style="font-size:1.35rem;font-weight:800">${money(l.price)}${rent ? '<span class="muted" style="font-size:1rem;font-weight:500">/mo</span>' : ""}</p>
+      </div>
+      <div style="text-align:right"><span class="wordmark" style="align-items:flex-end"><span class="wm-top">Coldwell Banker</span><span class="wm-sub">Properties</span></span><p class="small muted">info@coldwellpropertyhub.com<br>1855 Gateway Blvd, Ste 670, Concord, CA 94520</p></div>
+    </div>
+    <div class="sheet-photos">${rooms.slice(0, 6).map((r, i) => `<div class="ph ${tones[i % 4]}" data-label="${r}">${icon("camera")}</div>`).join("")}</div>
+    <p class="small muted" style="margin-top:.4rem">${l.photos} photos online. Take the ${tours} at the listing link below.</p>
+    <section><h2>About this home</h2><p style="font-size:.95rem">${esc(l.description)}</p></section>
+    <div class="sheet-cols">
+      <section><h2>Facts</h2><table><tbody>${facts.map(row).join("")}</tbody></table></section>
+      <section><h2>${rent ? "Rent, deposit and fees" : "Price and monthly costs"}</h2><table><tbody>${costs.map(row).join("")}</tbody></table>
+        ${rent ? '<p class="small muted" style="margin-top:.5rem">Move-in funds are paid in full before you get the keys.</p>' : ""}
+        <h2>Features and amenities</h2><ul>${l.amenities.map((a) => `<li>${esc(a)}</li>`).join("")}</ul>
+      </section>
+    </div>
+    <section><h2>Floor plan</h2><div class="ph plan t3" data-label="Floor plan with room sizes">${icon("plan", "icon icon-lg")}</div></section>
+    <section class="sheet-foot">
+      <p><strong>${{ pm: "Managed by", owner: "Listed by the owner", broker: "Listed by" }[l.lister.kind]} ${esc(l.lister.name)}</strong>, ${esc(l.lister.license)}.</p>
+      <p>Full listing, 3D tour and application: ${esc(url)}. Check this listing is real at ${esc(location.origin)}/verify/ with ID ${l.id}.</p>
+      <p>Details as of ${new Date().toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })}. Price and availability can change; the live listing is always current. Equal Housing Opportunity.</p>
+    </section>`;
+});
+</script>
+</body>
+</html>

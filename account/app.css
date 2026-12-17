@@ -1,0 +1,113 @@
+/* Tenant account styles. Colours match the public site. Every class starts with a- and every rule sits under .acct, so nothing here changes the public pages and the public stylesheet changes nothing here. */
+body.acct {
+  --acct-color-primary: #012169;
+  --acct-color-primary-hover: #0040CB;
+  --acct-color-primary-subtle: #E1EBFF;
+  --acct-color-on-primary: #FFFFFF;
+  --acct-color-bg: #FFFFFF;
+  --acct-color-bg-subtle: #F7F8F9;
+  --acct-color-surface-muted: #EFF1F3;
+  --acct-color-border: #E3E6E9;
+  --acct-color-border-strong: #76808B;
+  --acct-color-text: #111418;
+  --acct-color-text-muted: #59626D;
+  --acct-color-success: #166534;
+  --acct-color-success-subtle: #E3F5E9;
+  --acct-color-warning: #8A4A06;
+  --acct-color-warning-subtle: #FDF1D8;
+  --acct-color-error: #B42318;
+  --acct-color-error-subtle: #FDE8E6;
+  --acct-color-focus-halo: rgb(31 105 255 / 0.3);
+  --acct-font: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --acct-radius-md: 0.625rem;
+  --acct-radius-lg: 0.75rem;
+  --acct-radius-pill: 9999px;
+  color-scheme: light;
+}
+.acct *,
+.acct *::before,
+.acct *::after {box-sizing: border-box;}
+body.acct {margin: 0; font-family: var(--acct-font); color: var(--acct-color-text); background: var(--acct-color-bg-subtle); line-height: 1.55; font-size: 1rem;}
+.acct a {color: var(--acct-color-primary);}
+.acct h1,
+.acct h2,
+.acct h3 {line-height: 1.2; margin: 0 0 0.75rem; letter-spacing: -0.01em;}
+.acct h1 {font-size: 1.75rem;}
+.acct h2 {font-size: 1.25rem;}
+.acct h3 {font-size: 1.0625rem;}
+.acct p {margin: 0 0 0.75rem;}
+.acct [hidden] {display: none !important;}
+.acct :focus-visible {outline: 2px solid var(--acct-color-primary-hover); outline-offset: 2px;}
+.acct .a-topbar {background: #fff; border-bottom: 1px solid var(--acct-color-border);}
+.acct .a-topbar-inner {max-width: 60rem; margin: 0 auto; padding: 0.875rem 1rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem;}
+.acct .a-wordmark {text-decoration: none; color: var(--acct-color-primary); font-weight: 800; letter-spacing: 0.04em; font-size: 0.95rem; line-height: 1.1;}
+.acct .a-wordmark small {display: block; font-weight: 600; letter-spacing: 0.3em; font-size: 0.6rem;}
+.acct .a-tabs {max-width: 60rem; margin: 0 auto; padding: 0 1rem; display: flex; gap: 0.25rem; overflow-x: auto;}
+.acct .a-tabs a {padding: 0.75rem 0.875rem; text-decoration: none; color: var(--acct-color-text-muted); font-weight: 600; font-size: 0.9375rem; border-bottom: 2px solid transparent; white-space: nowrap;}
+.acct .a-tabs a[aria-current="page"] {color: var(--acct-color-primary); border-bottom-color: var(--acct-color-primary);}
+.acct main {max-width: 60rem; margin: 0 auto; padding: 1.5rem 1rem 3rem;}
+.acct .a-auth-card {max-width: 26rem; margin: 3rem auto; background: #fff; border: 1px solid var(--acct-color-border); border-radius: var(--acct-radius-lg); padding: 1.75rem;}
+.acct .a-card {background: #fff; border: 1px solid var(--acct-color-border); border-radius: var(--acct-radius-lg); padding: 1.25rem; margin-bottom: 1rem;}
+.acct .a-grid {display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));}
+.acct .a-muted {color: var(--acct-color-text-muted);}
+.acct .a-page-intro {color: var(--acct-color-text-muted); margin: -0.25rem 0 1.25rem; max-width: 72ch;}
+.acct .a-small {font-size: 0.875rem;}
+.acct .a-stat {font-size: 1.5rem; font-weight: 700;}
+.acct .a-btn {display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 2.75rem; padding: 0.5rem 1.125rem; border-radius: var(--acct-radius-pill); font: inherit; font-weight: 600; border: 1px solid transparent; cursor: pointer; text-decoration: none;}
+.acct .a-btn-primary {background: var(--acct-color-primary); color: var(--acct-color-on-primary);}
+.acct .a-btn-primary:hover {background: var(--acct-color-primary-hover);}
+.acct .a-btn-ghost {background: transparent; color: var(--acct-color-primary); border-color: var(--acct-color-border);}
+.acct .a-btn-block {width: 100%;}
+.acct .a-btn[disabled] {opacity: 0.6; cursor: wait;}
+.acct label {display: block; font-weight: 600; font-size: 0.9375rem; margin-bottom: 0.375rem;}
+.acct .a-field {margin-bottom: 1rem;}
+.acct .a-check-label {display: flex; gap: 0.5rem; align-items: flex-start;}
+.acct .a-check-label input {width: auto; margin-top: 0.25rem; flex: none;}
+.acct input,
+.acct select,
+.acct textarea {width: 100%; font: inherit; padding: 0.625rem 0.75rem; border: 1px solid var(--acct-color-border-strong); border-radius: var(--acct-radius-md); background: #fff; color: var(--acct-color-text);}
+.acct textarea {min-height: 7rem; resize: vertical;}
+.acct input:focus,
+.acct select:focus,
+.acct textarea:focus {outline: none; border-color: var(--acct-color-primary-hover); box-shadow: 0 0 0 3px var(--acct-color-focus-halo);}
+.acct fieldset {border: 0; padding: 0; margin: 0 0 1rem;}
+.acct legend {font-weight: 600; margin-bottom: 0.5rem;}
+.acct .a-choice {display: flex; gap: 0.625rem; align-items: flex-start; font-weight: 400; padding: 0.5rem 0;}
+.acct .a-choice input {width: 1.25rem; height: 1.25rem; margin-top: 0.15rem; flex: none;}
+.acct .a-notice {border-radius: var(--acct-radius-md); padding: 0.875rem 1rem; margin-bottom: 1rem;}
+.acct .a-notice-warning {background: var(--acct-color-warning-subtle); color: var(--acct-color-warning);}
+.acct .a-notice-error {background: var(--acct-color-error-subtle); color: var(--acct-color-error);}
+.acct .a-notice-success {background: var(--acct-color-success-subtle); color: var(--acct-color-success);}
+.acct .a-badge {display: inline-block; padding: 0.125rem 0.625rem; border-radius: var(--acct-radius-pill); background: var(--acct-color-surface-muted); font-size: 0.8125rem; font-weight: 600;}
+.acct .a-badge-success {background: var(--acct-color-success-subtle); color: var(--acct-color-success);}
+.acct .a-badge-error {background: var(--acct-color-error-subtle); color: var(--acct-color-error);}
+.acct .a-badge-warning {background: var(--acct-color-warning-subtle); color: var(--acct-color-warning);}
+.acct .a-card-overdue {border-color: var(--acct-color-error); border-left-width: 6px;}
+.acct .a-timeline {list-style: none; padding: 0; margin: 0;}
+.acct .a-timeline li {padding: 0.5rem 0 0.5rem 1rem; border-left: 2px solid var(--acct-color-border);}
+.acct .a-table {width: 100%; border-collapse: collapse; font-size: 0.9375rem;}
+.acct .a-table th,
+.acct .a-table td {text-align: left; padding: 0.5rem 0.375rem; border-bottom: 1px solid var(--acct-color-border); overflow-wrap: anywhere;}
+.acct .a-card .a-table {margin-bottom: 0.75rem;}
+.acct .a-details {display: grid; grid-template-columns: max-content 1fr; gap: 0.375rem 1rem; margin: 0;}
+.acct .a-details dt {color: var(--acct-color-text-muted);}
+.acct .a-details dd {margin: 0; font-weight: 600; overflow-wrap: anywhere;}
+.acct .a-code-value {padding: 0.75rem; background: var(--acct-color-bg-subtle); border: 1px solid var(--acct-color-border); border-radius: var(--acct-radius-md); overflow-wrap: anywhere; font-family: ui-monospace, monospace; font-size: 0.8125rem;}
+.acct summary {cursor: pointer; margin-bottom: 1rem; overflow-wrap: anywhere;}
+.acct .a-form-row {display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 0 1rem;}
+.acct .a-compact-field {max-width: 18rem;}
+.acct .a-field-button {display: flex; align-items: end;}
+.acct .a-table-wrap {overflow-x: auto; background: #fff; border: 1px solid var(--acct-color-border); border-radius: var(--acct-radius-lg); padding: 0.5rem; margin-bottom: 1rem;}
+.acct .a-photo-links {display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 0.75rem;}
+@media (max-width: 30rem) {
+.acct .a-details,
+.acct .a-form-row {grid-template-columns: 1fr;}
+.acct .a-details dd {margin-bottom: 0.5rem;}
+.acct .a-auth-card {margin: 1rem; padding: 1.25rem;}
+.acct main {padding-inline: 0.75rem;}
+.acct .a-card {padding: 1rem;}
+.acct .a-field-button .a-btn,
+.acct form > .a-btn {width: 100%;}
+}
+.acct .a-link-button {background: none; border: 0; padding: 0; font: inherit; color: var(--acct-color-primary); text-decoration: underline; cursor: pointer; text-align: left;}
+.acct .a-link-button[disabled] {opacity: 0.6; cursor: wait;}

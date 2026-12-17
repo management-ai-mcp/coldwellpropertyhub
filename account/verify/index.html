@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- @head -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' http://localhost:8004 https://script.google.com https://script.googleusercontent.com https://tiles.openfreemap.org; worker-src blob:; frame-src https://my.matterport.com https://kuula.co https://www.youtube-nocookie.com; form-action 'self' https://script.google.com; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex" data-prelaunch>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="/assets/css/site.css?v=e3490ad463">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<script src="/assets/js/site.js?v=d5ecb9c64d" defer></script>
+<!-- /@head -->
+<title>Sign in | Coldwell Banker Properties</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="/account/app.css">
+<script src="/assets/js/config.js?v=c5c7f45b44" defer></script>
+<script src="/account/verify/verify.js" defer></script>
+</head>
+<body class="acct">
+<header class="a-topbar">
+  <div class="a-topbar-inner">
+    <a class="a-wordmark" href="/">COLDWELL BANKER<small>PROPERTIES</small></a>
+  </div>
+</header>
+<main id="main">
+  <section class="a-auth-card" id="ready" hidden>
+    <h1>Sign in to your account</h1>
+    <p class="a-muted">Press the button to finish signing in. This link works once.</p>
+    <p class="a-notice a-notice-error" id="verify-error" role="alert" hidden></p>
+    <button class="a-btn a-btn-primary a-btn-block" type="button" id="continue">Continue to my account</button>
+  </section>
+  <section class="a-auth-card" id="bad" hidden>
+    <h1>This link has expired or was already used</h1>
+    <p><a href="/account/">Ask for a new sign-in link</a>.</p>
+  </section>
+</main>
+</body>
+</html>

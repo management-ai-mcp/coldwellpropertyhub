@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /review/
+Disallow: /apply/
+Disallow: /signin/
+
+Sitemap: https://coldwellpropertyhub.com/sitemap.xml
