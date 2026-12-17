@@ -10,9 +10,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="/assets/css/site.css?v=e3490ad463">
+<link rel="stylesheet" href="/assets/css/site.css?v=6be7a248f9">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<script src="/assets/js/site.js?v=d5ecb9c64d" defer></script>
+<script src="/assets/js/site.js?v=6044fe6190" defer></script>
 <!-- /@head -->
 <title>Coldwell Banker Properties | Homes for rent and for sale in 10 states</title>
 <meta name="description" content="Search verified houses and apartments for rent and homes for sale in 10 states. See every cost up front, tour online and apply in about 15 minutes.">
@@ -272,14 +272,16 @@
   </div>
 </footer>
 <!-- /@footer -->
-<script src="/assets/js/listings-data.js?v=6509ae4739"></script>
+<script src="/assets/js/listings-data.js?v=d08beb7ac6"></script>
 <script>
 document.addEventListener("DOMContentLoaded", function () {
   const { $, $$, card } = window.Site;
   const rentals = window.LISTINGS.filter((l) => l.mode === "rent");
   $("#featured").innerHTML = rentals.slice(0, 6).map(card).join("");
   $("#hero-new").innerHTML = rentals.slice().sort((a, b) => b.n - a.n).slice(0, 3).map(card).join("");
-  $("#for-sale").innerHTML = window.LISTINGS.filter((l) => l.mode === "sale").slice(0, 3).map(card).join("");
+  const forSale = window.LISTINGS.filter((l) => l.mode === "sale").concat(window.LISTINGS.filter((l) => l.forSale && l.ask).map(window.Site.asSale));
+  if (forSale.length) $("#for-sale").innerHTML = forSale.slice(0, 3).map(card).join("");
+  else $("#for-sale").closest("section").hidden = true;
   $$("[data-home-search]").forEach((form) => {
     $$("[data-search-mode]", form).forEach((b) => b.addEventListener("click", () => {
       $$("[data-search-mode]", form).forEach((x) => x.setAttribute("aria-pressed", String(x === b)));

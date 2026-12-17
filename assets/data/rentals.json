@@ -1,74 +1,1502 @@
 [
   {
-    "id": "SMP-1001",
-    "address": "1201 Sample Ave, Columbus, OH 43201",
-    "rent_cents": 185000,
-    "deposit_cents": 185000,
-    "beds": 3,
-    "pets": "Up to 2 pets. $300 pet deposit, $35/mo pet rent."
+    "id": "RI-1001",
+    "address": "1433 W 96th St, Los Angeles, CA 90047",
+    "rent_cents": 222500,
+    "deposit_cents": 222500,
+    "beds": 2,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 59990000
   },
   {
-    "id": "SMP-1002",
-    "address": "88 Sample St, Unit 2B, Columbus, OH 43215",
+    "id": "RI-1002",
+    "address": "1450 W 67th St, Los Angeles, CA 90047",
+    "rent_cents": 235000,
+    "deposit_cents": 235000,
+    "beds": 2,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 66990000
+  },
+  {
+    "id": "RI-1003",
+    "address": "2624 Howard Dr, Redding, CA 96001",
+    "rent_cents": 235000,
+    "deposit_cents": 235000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 37490000
+  },
+  {
+    "id": "RI-1004",
+    "address": "34034 Walnut Creek Rd, Wildomar, CA 92595",
+    "rent_cents": 342500,
+    "deposit_cents": 342500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 53500000
+  },
+  {
+    "id": "RI-1005",
+    "address": "41435 Mcwhinney Ln, Big Bear Lake, CA 92315",
+    "rent_cents": 352500,
+    "deposit_cents": 352500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 70900000
+  },
+  {
+    "id": "RI-1006",
+    "address": "5710 Greycourt Ave, San Diego, CA 92114",
+    "rent_cents": 395000,
+    "deposit_cents": 395000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 76990000
+  },
+  {
+    "id": "RI-1007",
+    "address": "730 Pino Way, Salinas, CA 93905",
+    "rent_cents": 437500,
+    "deposit_cents": 437500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 79900000
+  },
+  {
+    "id": "RI-1008",
+    "address": "322 Casa Loma Rd, Morgan Hill, CA 95037",
+    "rent_cents": 360000,
+    "deposit_cents": 360000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 105000000
+  },
+  {
+    "id": "RI-1009",
+    "address": "12615 Senda Acantilada, San Diego, CA 92128",
+    "rent_cents": 557500,
+    "deposit_cents": 557500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 114900000
+  },
+  {
+    "id": "RI-1010",
+    "address": "450 E Laurel Cir, Palm Springs, CA 92262",
+    "rent_cents": 370000,
+    "deposit_cents": 370000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 118900000
+  },
+  {
+    "id": "RI-1011",
+    "address": "553 Bell Ave, Livermore, CA 94550",
+    "rent_cents": 510000,
+    "deposit_cents": 510000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 146950000
+  },
+  {
+    "id": "RI-1012",
+    "address": "1417 Willowtree Ct, San Jose, CA 95118",
+    "rent_cents": 442500,
+    "deposit_cents": 442500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 149900000
+  },
+  {
+    "id": "RI-1013",
+    "address": "195 Pleasant Valley Dr, Walnut Creek, CA 94597",
+    "rent_cents": 560000,
+    "deposit_cents": 560000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 169999900
+  },
+  {
+    "id": "RI-1014",
+    "address": "25685 Morse Dr, Carmel, CA 93923",
+    "rent_cents": 367500,
+    "deposit_cents": 367500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 172500000
+  },
+  {
+    "id": "RI-1015",
+    "address": "15060 Montebello Rd, Cupertino, CA 95014",
+    "rent_cents": 885000,
+    "deposit_cents": 885000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 585000000
+  },
+  {
+    "id": "RI-1016",
+    "address": "654 Harvest Hill St, Lewisville, TX 75067",
+    "rent_cents": 195000,
+    "deposit_cents": 195000,
+    "beds": 2,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 25000000
+  },
+  {
+    "id": "RI-1017",
+    "address": "1170 Grand Pass, Canyon Lake, TX 78133",
+    "rent_cents": 165000,
+    "deposit_cents": 165000,
+    "beds": 2,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 45450000
+  },
+  {
+    "id": "RI-1018",
+    "address": "8708 Crestview Dr, Denton, TX 76207",
+    "rent_cents": 320000,
+    "deposit_cents": 320000,
+    "beds": 2,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 70000000
+  },
+  {
+    "id": "RI-1019",
+    "address": "204 S J J Lemmon St, Hutchins, TX 75141",
+    "rent_cents": 140000,
+    "deposit_cents": 140000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 13990000
+  },
+  {
+    "id": "RI-1020",
+    "address": "917 Emerson Dr, Waco, TX 76710",
+    "rent_cents": 175000,
+    "deposit_cents": 175000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 24000000
+  },
+  {
+    "id": "RI-1021",
+    "address": "2763 Prosperity Ave, Dallas, TX 75216",
+    "rent_cents": 237500,
+    "deposit_cents": 237500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 26350000
+  },
+  {
+    "id": "RI-1022",
+    "address": "135 Snug Harbor Dr, Conroe, TX 77356",
+    "rent_cents": 235000,
+    "deposit_cents": 235000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 26990000
+  },
+  {
+    "id": "RI-1023",
+    "address": "4817 Willow Branch Ct, Fort Worth, TX 76036",
+    "rent_cents": 277500,
+    "deposit_cents": 277500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 27990000
+  },
+  {
+    "id": "RI-1024",
+    "address": "403 Dove Hollow Trail, Georgetown, TX 78633",
+    "rent_cents": 265000,
+    "deposit_cents": 265000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 28900000
+  },
+  {
+    "id": "RI-1025",
+    "address": "4212 Elk Hair Dr, Royse City, TX 75189",
+    "rent_cents": 300000,
+    "deposit_cents": 300000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 29900000
+  },
+  {
+    "id": "RI-1026",
+    "address": "18115 Garnet Red Rd, Cypress, TX 77429",
+    "rent_cents": 252500,
+    "deposit_cents": 252500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 29978600
+  },
+  {
+    "id": "RI-1027",
+    "address": "16518 Crossing Cir, Lindale, TX 75771",
+    "rent_cents": 230000,
+    "deposit_cents": 230000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 33490000
+  },
+  {
+    "id": "RI-1028",
+    "address": "1109 Overdowns Dr, Plano, TX 75023",
+    "rent_cents": 285000,
+    "deposit_cents": 285000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 35000000
+  },
+  {
+    "id": "RI-1029",
+    "address": "21015 Eagle Bend, Katy, TX 77450",
+    "rent_cents": 320000,
+    "deposit_cents": 320000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 45900000
+  },
+  {
+    "id": "RI-1030",
+    "address": "1012 Edwards St, Houston, TX 77007",
+    "rent_cents": 407500,
+    "deposit_cents": 407500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 66750000
+  },
+  {
+    "id": "RI-1031",
+    "address": "251 Goodwin Ln, Guilford, NY 13780",
+    "rent_cents": 212500,
+    "deposit_cents": 212500,
+    "beds": 2,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 55000000
+  },
+  {
+    "id": "RI-1032",
+    "address": "8755 Greyton H Taylor Memorial Dr, Urbana, NY 14840",
+    "rent_cents": 135000,
+    "deposit_cents": 135000,
+    "beds": 2,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 55900000
+  },
+  {
+    "id": "RI-1033",
+    "address": "26233 Keyser Rd, Evans Mills, NY 13637",
+    "rent_cents": 257500,
+    "deposit_cents": 257500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 33990000
+  },
+  {
+    "id": "RI-1034",
+    "address": "1568 Water St, Newfane, NY 14126",
+    "rent_cents": 240000,
+    "deposit_cents": 240000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 35000000
+  },
+  {
+    "id": "RI-1035",
+    "address": "6254 County Hwy, Roxbury, NY 12421",
+    "rent_cents": 162500,
+    "deposit_cents": 162500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 38900000
+  },
+  {
+    "id": "RI-1036",
+    "address": "15 Hopeful Ln, Wilton, NY 12831",
+    "rent_cents": 222500,
+    "deposit_cents": 222500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 41990000
+  },
+  {
+    "id": "RI-1037",
+    "address": "235 Jump Brook RD, Roxbury, NY 12474",
+    "rent_cents": 192500,
+    "deposit_cents": 192500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 53000000
+  },
+  {
+    "id": "RI-1038",
+    "address": "4639 Highway 28, Hartwick, NY 13326",
+    "rent_cents": 232500,
+    "deposit_cents": 232500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 58900000
+  },
+  {
+    "id": "RI-1039",
+    "address": "730 Mill St, Windham, NY 12496",
+    "rent_cents": 217500,
+    "deposit_cents": 217500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 59900000
+  },
+  {
+    "id": "RI-1040",
+    "address": "35 Nicoll AVE, Central Islip, NY 11722",
+    "rent_cents": 412500,
+    "deposit_cents": 412500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 64000000
+  },
+  {
+    "id": "RI-1041",
+    "address": "24 Miller AVE, East Moriches, NY 11940",
+    "rent_cents": 362500,
+    "deposit_cents": 362500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 65990000
+  },
+  {
+    "id": "RI-1042",
+    "address": "36 Lyndon Road, Queensbury, NY 12804",
+    "rent_cents": 297500,
+    "deposit_cents": 297500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 67990000
+  },
+  {
+    "id": "RI-1043",
+    "address": "28 Gina CT, Patchogue, NY 11772",
+    "rent_cents": 377500,
+    "deposit_cents": 377500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 69900000
+  },
+  {
+    "id": "RI-1044",
+    "address": "380 Homestead Way, Greenport, NY 11944",
+    "rent_cents": 397500,
+    "deposit_cents": 397500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 114990000
+  },
+  {
+    "id": "RI-1045",
+    "address": "2-48 148th Street, Whitestone, NY 11357",
+    "rent_cents": 605000,
+    "deposit_cents": 605000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 194900000
+  },
+  {
+    "id": "RI-1046",
+    "address": "8475 NW 39th Cir, Gainesville, FL 32653",
+    "rent_cents": 137500,
+    "deposit_cents": 137500,
+    "beds": 2,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 24500000
+  },
+  {
+    "id": "RI-1047",
+    "address": "2912 Hawthorne St, Sarasota, FL 34239",
+    "rent_cents": 172500,
+    "deposit_cents": 172500,
+    "beds": 2,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 29999900
+  },
+  {
+    "id": "RI-1048",
+    "address": "124 Center St, Winter Haven, FL 33880",
+    "rent_cents": 160000,
+    "deposit_cents": 160000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 16500000
+  },
+  {
+    "id": "RI-1049",
+    "address": "14820 Atlantic Ave, Hudson, FL 34667",
+    "rent_cents": 210000,
+    "deposit_cents": 210000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 22990000
+  },
+  {
+    "id": "RI-1050",
+    "address": "7922 Lorient Dr, Jacksonville, FL 32210",
+    "rent_cents": 210000,
+    "deposit_cents": 210000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 26900000
+  },
+  {
+    "id": "RI-1051",
+    "address": "7624 Rex Hill Trail, Orlando, FL 32818",
+    "rent_cents": 242500,
+    "deposit_cents": 242500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 33500000
+  },
+  {
+    "id": "RI-1052",
+    "address": "809 Pine Moss Rd, Jacksonville, FL 32218",
+    "rent_cents": 242500,
+    "deposit_cents": 242500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 34000000
+  },
+  {
+    "id": "RI-1053",
+    "address": "18204 Ackerman Ave, Port Charlotte, FL 33948",
+    "rent_cents": 277500,
+    "deposit_cents": 277500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 37900000
+  },
+  {
+    "id": "RI-1054",
+    "address": "273 Porter St, Naples, FL 34113",
+    "rent_cents": 240000,
+    "deposit_cents": 240000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 39000000
+  },
+  {
+    "id": "RI-1055",
+    "address": "2755 Abbey Ave, Orlando, FL 32833",
+    "rent_cents": 210000,
+    "deposit_cents": 210000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 40000000
+  },
+  {
+    "id": "RI-1056",
+    "address": "429 Avenida Hermosa, West Palm Beach, FL 33405",
+    "rent_cents": 212500,
+    "deposit_cents": 212500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 45990000
+  },
+  {
+    "id": "RI-1057",
+    "address": "441 NE 5th Ave, Cape Coral, FL 33909",
+    "rent_cents": 405000,
+    "deposit_cents": 405000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 50000000
+  },
+  {
+    "id": "RI-1058",
+    "address": "1608 NE 14th Ter, Fort Lauderdale, FL 33305",
+    "rent_cents": 312500,
+    "deposit_cents": 312500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 65000000
+  },
+  {
+    "id": "RI-1059",
+    "address": "30315 Racoon Run, Big Pine Key, FL 33043",
+    "rent_cents": 352500,
+    "deposit_cents": 352500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 69500000
+  },
+  {
+    "id": "RI-1060",
+    "address": "2809 Cape Coral Pkwy W, Cape Coral, FL 33914",
+    "rent_cents": 400000,
+    "deposit_cents": 400000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 77290000
+  },
+  {
+    "id": "RI-1061",
+    "address": "1805 Lincoln Dr, Williamsport, PA 17701",
+    "rent_cents": 110000,
+    "deposit_cents": 110000,
+    "beds": 2,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 11000000
+  },
+  {
+    "id": "RI-1062",
+    "address": "202 10th St, Aspinwall, PA 15215",
+    "rent_cents": 140000,
+    "deposit_cents": 140000,
+    "beds": 2,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 31900000
+  },
+  {
+    "id": "RI-1063",
+    "address": "430 Chestnut St, Pleasantville, PA 16341",
+    "rent_cents": 177500,
+    "deposit_cents": 177500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 22490000
+  },
+  {
+    "id": "RI-1064",
+    "address": "1002 N Pitt St, Carlisle, PA 17013",
+    "rent_cents": 182500,
+    "deposit_cents": 182500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 26490000
+  },
+  {
+    "id": "RI-1065",
+    "address": "201 W Main St, Newburg, PA 17240",
+    "rent_cents": 212500,
+    "deposit_cents": 212500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 28290000
+  },
+  {
+    "id": "RI-1066",
+    "address": "3982 Marietta Ave, Columbia, PA 17512",
+    "rent_cents": 190000,
+    "deposit_cents": 190000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 29990000
+  },
+  {
+    "id": "RI-1067",
+    "address": "303 Otter Ct, Bushkill, PA 18324",
+    "rent_cents": 325000,
+    "deposit_cents": 325000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 32490000
+  },
+  {
+    "id": "RI-1068",
+    "address": "8028 Pine Rd, Philadelphia, PA 19111",
+    "rent_cents": 242500,
+    "deposit_cents": 242500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 36900000
+  },
+  {
+    "id": "RI-1069",
+    "address": "625 Annette Dr, York, PA 17403",
+    "rent_cents": 235000,
+    "deposit_cents": 235000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 37990000
+  },
+  {
+    "id": "RI-1070",
+    "address": "112 Ridge Dr, Milford, PA 18337",
+    "rent_cents": 260000,
+    "deposit_cents": 260000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 42000000
+  },
+  {
+    "id": "RI-1071",
+    "address": "133 Hannahstown Rd, Jefferson Twp, PA 16002",
+    "rent_cents": 177500,
+    "deposit_cents": 177500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 42500000
+  },
+  {
+    "id": "RI-1072",
+    "address": "17 Silhouette Ln, Waymart, PA 18472",
+    "rent_cents": 202500,
+    "deposit_cents": 202500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 43990000
+  },
+  {
+    "id": "RI-1073",
+    "address": "1425 Stuckert Rd, Warrington, PA 18976",
+    "rent_cents": 292500,
+    "deposit_cents": 292500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 73000000
+  },
+  {
+    "id": "RI-1074",
+    "address": "70 Heyburn Rd, Chadds Ford, PA 19317",
+    "rent_cents": 342500,
+    "deposit_cents": 342500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 82500000
+  },
+  {
+    "id": "RI-1075",
+    "address": "837 Youngs Ford Rd, Gladwyne, PA 19035",
+    "rent_cents": 240000,
+    "deposit_cents": 240000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 125000000
+  },
+  {
+    "id": "RI-1076",
+    "address": "512 Wilkin Ave, Danville, IL 61832",
+    "rent_cents": 140000,
+    "deposit_cents": 140000,
+    "beds": 2,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 13990000
+  },
+  {
+    "id": "RI-1077",
+    "address": "1611 W Blackberry Ln, Peoria, IL 61615",
+    "rent_cents": 157500,
+    "deposit_cents": 157500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 22490000
+  },
+  {
+    "id": "RI-1078",
+    "address": "1931 Terrace Rd, Homewood, IL 60430",
+    "rent_cents": 250000,
+    "deposit_cents": 250000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 27500000
+  },
+  {
+    "id": "RI-1079",
+    "address": "1103 State St, DeKalb, IL 60115",
+    "rent_cents": 217500,
+    "deposit_cents": 217500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 33600000
+  },
+  {
+    "id": "RI-1080",
+    "address": "823 Timber Lake Dr, Antioch, IL 60002",
+    "rent_cents": 230000,
+    "deposit_cents": 230000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 41500000
+  },
+  {
+    "id": "RI-1081",
+    "address": "711 Violet Cir, Naperville, IL 60540",
+    "rent_cents": 285000,
+    "deposit_cents": 285000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 47600000
+  },
+  {
+    "id": "RI-1082",
+    "address": "365 Golden Eye Ct, Staunton, IL 62088",
+    "rent_cents": 245000,
+    "deposit_cents": 245000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 47990000
+  },
+  {
+    "id": "RI-1083",
+    "address": "1233 Woodside Ave, La Grange Park, IL 60526",
+    "rent_cents": 252500,
+    "deposit_cents": 252500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 54900000
+  },
+  {
+    "id": "RI-1084",
+    "address": "1105 W Grove St, Arlington Heights, IL 60005",
+    "rent_cents": 270000,
+    "deposit_cents": 270000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 55000000
+  },
+  {
+    "id": "RI-1085",
+    "address": "1931 Crossing Ct, Naperville, IL 60540",
+    "rent_cents": 317500,
+    "deposit_cents": 317500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 59000000
+  },
+  {
+    "id": "RI-1086",
+    "address": "200 N Shore Dr, Oakwood Hills, IL 60013",
+    "rent_cents": 352500,
+    "deposit_cents": 352500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 63300000
+  },
+  {
+    "id": "RI-1087",
+    "address": "3S175 Blackcherry Ln, Glen Ellyn, IL 60137",
+    "rent_cents": 260000,
+    "deposit_cents": 260000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 77500000
+  },
+  {
+    "id": "RI-1088",
+    "address": "2204 N Kildare Ave, Chicago, IL 60639",
+    "rent_cents": 345000,
+    "deposit_cents": 345000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 82500000
+  },
+  {
+    "id": "RI-1089",
+    "address": "31 Fox Trl, Lincolnshire, IL 60069",
+    "rent_cents": 432500,
+    "deposit_cents": 432500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 98000000
+  },
+  {
+    "id": "RI-1090",
+    "address": "23737 W Milton Rd, Wauconda, IL 60084",
+    "rent_cents": 577500,
+    "deposit_cents": 577500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 239500000
+  },
+  {
+    "id": "RI-1091",
+    "address": "316 Johnson Street, Columbus, OH 43203",
+    "rent_cents": 122500,
+    "deposit_cents": 122500,
+    "beds": 2,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 21500000
+  },
+  {
+    "id": "RI-1092",
+    "address": "17338 Upper Fredericktown Amity Road, Fredericktown, OH 43019",
+    "rent_cents": 127500,
+    "deposit_cents": 127500,
+    "beds": 2,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 32500000
+  },
+  {
+    "id": "RI-1093",
+    "address": "1235 Dublin Dr, Waterville, OH 43566",
+    "rent_cents": 172500,
+    "deposit_cents": 172500,
+    "beds": 2,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 37990000
+  },
+  {
+    "id": "RI-1094",
+    "address": "1504 Manhattan Ave, Youngstown, OH 44509",
+    "rent_cents": 120000,
+    "deposit_cents": 120000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 12000000
+  },
+  {
+    "id": "RI-1095",
+    "address": "1082 Polley Dr, Austintown, OH 44515",
     "rent_cents": 132500,
     "deposit_cents": 132500,
-    "beds": 1,
-    "pets": "Cats only. $250 pet deposit."
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 16500000
   },
   {
-    "id": "SMP-1003",
-    "address": "415 Sample Ct, Columbus, OH 43214",
+    "id": "RI-1096",
+    "address": "21 Timothy Ave, Willard, OH 44890",
+    "rent_cents": 152500,
+    "deposit_cents": 152500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 22490000
+  },
+  {
+    "id": "RI-1097",
+    "address": "845 Brough Ave, Hamilton, OH 45015",
+    "rent_cents": 240000,
+    "deposit_cents": 240000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 25000000
+  },
+  {
+    "id": "RI-1098",
+    "address": "6150 State Route 123, Franklin, OH 45005",
+    "rent_cents": 192500,
+    "deposit_cents": 192500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 28990000
+  },
+  {
+    "id": "RI-1099",
+    "address": "710 Meadowland Trail, Toledo, OH 43615",
+    "rent_cents": 235000,
+    "deposit_cents": 235000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 34990000
+  },
+  {
+    "id": "RI-1100",
+    "address": "4875 Kings Ridge Circle, Mad River Township, OH 45324",
+    "rent_cents": 245000,
+    "deposit_cents": 245000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 35500000
+  },
+  {
+    "id": "RI-1101",
+    "address": "1026 S T-129, Zanesfield, OH 43360",
+    "rent_cents": 160000,
+    "deposit_cents": 160000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 41500000
+  },
+  {
+    "id": "RI-1102",
+    "address": "9223 North Street, Plain City, OH 43064",
+    "rent_cents": 187500,
+    "deposit_cents": 187500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 42990000
+  },
+  {
+    "id": "RI-1103",
+    "address": "5490 Saint Andrews Drive, Westerville, OH 43082",
+    "rent_cents": 230000,
+    "deposit_cents": 230000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 48490000
+  },
+  {
+    "id": "RI-1104",
+    "address": "407 S Landon Lane, Springfield, OH 45505",
+    "rent_cents": 297500,
+    "deposit_cents": 297500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 53490000
+  },
+  {
+    "id": "RI-1105",
+    "address": "6276 Lattuga Drive, Hilliard, OH 43026",
+    "rent_cents": 255000,
+    "deposit_cents": 255000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 55000000
+  },
+  {
+    "id": "RI-1106",
+    "address": "124 Bennick Dr, Rutherfordton, NC 28139",
+    "rent_cents": 102500,
+    "deposit_cents": 102500,
+    "beds": 2,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 18500000
+  },
+  {
+    "id": "RI-1107",
+    "address": "413 West Ave, Charlotte, NC 28208",
+    "rent_cents": 152500,
+    "deposit_cents": 152500,
+    "beds": 2,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 25500000
+  },
+  {
+    "id": "RI-1108",
+    "address": "927 Santiato Dr, Fayetteville, NC 28314",
     "rent_cents": 215000,
     "deposit_cents": 215000,
     "beds": 3,
-    "pets": "Dogs under 50 lb. $35/mo pet rent."
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 25000000
   },
   {
-    "id": "SMP-1004",
-    "address": "2200 Sample Blvd, Unit 410, Atlanta, GA 30308",
-    "rent_cents": 109500,
-    "deposit_cents": 80000,
-    "beds": 0,
-    "pets": "No pets. Assistance animals are not pets and are always considered."
-  },
-  {
-    "id": "SMP-1005",
-    "address": "731 Sample Ln, Atlanta, GA 30316",
-    "rent_cents": 169500,
-    "deposit_cents": 169500,
+    "id": "RI-1109",
+    "address": "2413 Fosterdale Ln, Winston-Salem, NC 27107",
+    "rent_cents": 175000,
+    "deposit_cents": 175000,
     "beds": 3,
-    "pets": "Up to 2 pets. $35/mo pet rent each."
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 29000000
   },
   {
-    "id": "SMP-1006",
-    "address": "19 Sample Way, Charlotte, NC 28205",
-    "rent_cents": 229500,
-    "deposit_cents": 229500,
-    "beds": 4,
-    "pets": "Up to 2 pets. $400 pet deposit."
-  },
-  {
-    "id": "SMP-1007",
-    "address": "500 Sample Pl, Unit 7, Charlotte, NC 28203",
-    "rent_cents": 157500,
-    "deposit_cents": 157500,
-    "beds": 2,
-    "pets": "One pet under 30 lb."
-  },
-  {
-    "id": "SMP-1008",
-    "address": "2640 Sample Dr, Dallas, TX 75228",
-    "rent_cents": 199500,
-    "deposit_cents": 199500,
+    "id": "RI-1110",
+    "address": "2232 Coffman St, Fayetteville, NC 28306",
+    "rent_cents": 175000,
+    "deposit_cents": 175000,
     "beds": 3,
-    "pets": "Up to 2 pets. Breed limits follow the insurer's list."
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 29500000
   },
   {
-    "id": "SMP-1009",
-    "address": "1415 Sample Rd, Unit 112, Dallas, TX 75204",
-    "rent_cents": 145000,
-    "deposit_cents": 50000,
+    "id": "RI-1111",
+    "address": "4947 Robinhood Rd, Winston-Salem, NC 27106",
+    "rent_cents": 182500,
+    "deposit_cents": 182500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 29990000
+  },
+  {
+    "id": "RI-1112",
+    "address": "617 Groveton Trl, Wake Forest, NC 27587",
+    "rent_cents": 195000,
+    "deposit_cents": 195000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 31990000
+  },
+  {
+    "id": "RI-1113",
+    "address": "1401 Milan St, Durham, NC 27704",
+    "rent_cents": 250000,
+    "deposit_cents": 250000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 34190000
+  },
+  {
+    "id": "RI-1114",
+    "address": "707 Lickskillet Rd, Burnsville, NC 28714",
+    "rent_cents": 217500,
+    "deposit_cents": 217500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 37900000
+  },
+  {
+    "id": "RI-1115",
+    "address": "2091 Tanners Mill Dr, Durham, NC 27703",
+    "rent_cents": 240000,
+    "deposit_cents": 240000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 38000000
+  },
+  {
+    "id": "RI-1116",
+    "address": "345 W Lowrance Ave, Mooresville, NC 28115",
+    "rent_cents": 202500,
+    "deposit_cents": 202500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 39000000
+  },
+  {
+    "id": "RI-1117",
+    "address": "1511 Anterra Dr, Wake Forest, NC 27587",
+    "rent_cents": 242500,
+    "deposit_cents": 242500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 49900000
+  },
+  {
+    "id": "RI-1118",
+    "address": "218 Brown Rd, Hendersonville, NC 28791",
+    "rent_cents": 232500,
+    "deposit_cents": 232500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 59800000
+  },
+  {
+    "id": "RI-1119",
+    "address": "1021 Rose Angel Cir, Wake Forest, NC 27587",
+    "rent_cents": 272500,
+    "deposit_cents": 272500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 62990000
+  },
+  {
+    "id": "RI-1120",
+    "address": "405 New Rail Dr, Cary, NC 27513",
+    "rent_cents": 290000,
+    "deposit_cents": 290000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 67000000
+  },
+  {
+    "id": "RI-1121",
+    "address": "575 Timberbrook Dr, Sharpsburg, GA 30277",
+    "rent_cents": 185000,
+    "deposit_cents": 185000,
     "beds": 2,
-    "pets": "Up to 2 pets. $25/mo pet rent."
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 49970000
+  },
+  {
+    "id": "RI-1122",
+    "address": "170 Dogpatch Ln, Blue Ridge, GA 30513",
+    "rent_cents": 110000,
+    "deposit_cents": 110000,
+    "beds": 2,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 54900000
+  },
+  {
+    "id": "RI-1123",
+    "address": "1171 Main St, Barwick, GA 31626",
+    "rent_cents": 147500,
+    "deposit_cents": 147500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 19990000
+  },
+  {
+    "id": "RI-1124",
+    "address": "108 Ely St, Thomasville, GA 31792",
+    "rent_cents": 170000,
+    "deposit_cents": 170000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 21500000
+  },
+  {
+    "id": "RI-1125",
+    "address": "2354 Hackamore Dr, South Fulton, GA 30349",
+    "rent_cents": 200000,
+    "deposit_cents": 200000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 22500000
+  },
+  {
+    "id": "RI-1126",
+    "address": "6 Roundtree St, Statesboro, GA 30458",
+    "rent_cents": 150000,
+    "deposit_cents": 150000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 22500000
+  },
+  {
+    "id": "RI-1127",
+    "address": "144 Stallion Run, Dallas, GA 30132",
+    "rent_cents": 177500,
+    "deposit_cents": 177500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 24050000
+  },
+  {
+    "id": "RI-1128",
+    "address": "606 W Liberty St, Claxton, GA 30417",
+    "rent_cents": 167500,
+    "deposit_cents": 167500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 26900000
+  },
+  {
+    "id": "RI-1129",
+    "address": "1705 Gatewood Cir, Moultrie, GA 31768",
+    "rent_cents": 197500,
+    "deposit_cents": 197500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 27900000
+  },
+  {
+    "id": "RI-1130",
+    "address": "601 Zetterower Rd, Statesboro, GA 30458",
+    "rent_cents": 170000,
+    "deposit_cents": 170000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 28700000
+  },
+  {
+    "id": "RI-1131",
+    "address": "169 Carter Creek Pl, Temple, GA 30179",
+    "rent_cents": 185000,
+    "deposit_cents": 185000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 30000000
+  },
+  {
+    "id": "RI-1132",
+    "address": "190 Tanglewood Dr, Moultrie, GA 31768",
+    "rent_cents": 220000,
+    "deposit_cents": 220000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 34500000
+  },
+  {
+    "id": "RI-1133",
+    "address": "2033 Riverwood Dr, Gainesville, GA 30501",
+    "rent_cents": 250000,
+    "deposit_cents": 250000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 45000000
+  },
+  {
+    "id": "RI-1134",
+    "address": "14 Salbide Ave, Newnan, GA 30263",
+    "rent_cents": 252500,
+    "deposit_cents": 252500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 49500000
+  },
+  {
+    "id": "RI-1135",
+    "address": "3354 Locust Cove Rd, Gainesville, GA 30504",
+    "rent_cents": 255000,
+    "deposit_cents": 255000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 54900000
+  },
+  {
+    "id": "RI-1136",
+    "address": "26 Marlyn Drive, Rio Grande, NJ 08242",
+    "rent_cents": 197500,
+    "deposit_cents": 197500,
+    "beds": 2,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 44950000
+  },
+  {
+    "id": "RI-1137",
+    "address": "601 Turkey Point Road, Brick, NJ 08724",
+    "rent_cents": 272500,
+    "deposit_cents": 272500,
+    "beds": 2,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 59900000
+  },
+  {
+    "id": "RI-1138",
+    "address": "16 Butler Drive, Barnegat, NJ 08005",
+    "rent_cents": 297500,
+    "deposit_cents": 297500,
+    "beds": 2,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 59990000
+  },
+  {
+    "id": "RI-1139",
+    "address": "103 Valencia Dr, Monroe, NJ 08831",
+    "rent_cents": 255000,
+    "deposit_cents": 255000,
+    "beds": 2,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 62500000
+  },
+  {
+    "id": "RI-1140",
+    "address": "40 1/2 E Main St, Manasquan, NJ 08736",
+    "rent_cents": 215000,
+    "deposit_cents": 215000,
+    "beds": 2,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 99600000
+  },
+  {
+    "id": "RI-1141",
+    "address": "1 Sherwood Dr, Medford, NJ 08055",
+    "rent_cents": 237500,
+    "deposit_cents": 237500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 51500000
+  },
+  {
+    "id": "RI-1142",
+    "address": "6 Timothy Ln, Burlington Township, NJ 08016",
+    "rent_cents": 257500,
+    "deposit_cents": 257500,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 52500000
+  },
+  {
+    "id": "RI-1143",
+    "address": "130 Vreeland Ave, Bloomingdale, NJ 07403",
+    "rent_cents": 340000,
+    "deposit_cents": 340000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 58990000
+  },
+  {
+    "id": "RI-1144",
+    "address": "14 Shady Ln, Fanwood, NJ 07023",
+    "rent_cents": 365000,
+    "deposit_cents": 365000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 59900000
+  },
+  {
+    "id": "RI-1145",
+    "address": "65 Stager St, Nutley, NJ 07110",
+    "rent_cents": 300000,
+    "deposit_cents": 300000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 59950000
+  },
+  {
+    "id": "RI-1146",
+    "address": "418 Kaplan Ave, Hackensack, NJ 07601",
+    "rent_cents": 340000,
+    "deposit_cents": 340000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 62500000
+  },
+  {
+    "id": "RI-1147",
+    "address": "109 Valley Road, Neptune Township, NJ 07753",
+    "rent_cents": 360000,
+    "deposit_cents": 360000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 69000000
+  },
+  {
+    "id": "RI-1148",
+    "address": "2126 Dorothy Road, Toms River, NJ 08753",
+    "rent_cents": 385000,
+    "deposit_cents": 385000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 75000000
+  },
+  {
+    "id": "RI-1149",
+    "address": "159 Weigands Lane, Secaucus, NJ 07094",
+    "rent_cents": 480000,
+    "deposit_cents": 480000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 77990000
+  },
+  {
+    "id": "RI-1150",
+    "address": "35 Hartack Rd, Manalapan, NJ 07726",
+    "rent_cents": 360000,
+    "deposit_cents": 360000,
+    "beds": 3,
+    "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
+    "for_sale": true,
+    "ask_cents": 84900000
   }
 ]

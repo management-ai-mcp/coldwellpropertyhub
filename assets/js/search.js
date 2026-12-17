@@ -1,6 +1,6 @@
 // Search results for /rent/ and /buy/. Filters live in the URL so every search can be shared and saved.
 (function () {
-  const { $, $$, icon, money, card } = window.Site;
+  const { $, $$, icon, money, card, asSale, homeLink } = window.Site;
   const mode = document.body.dataset.mode === "buy" ? "sale" : "rent";
   const form = $("#filters");
   const list = $("#results-list");
@@ -62,7 +62,7 @@
     if (s.dogs && !l.pets.dogs) return false;
     if (s.avail && l.available > s.avail) return false;
     if (s.hoa !== "" && (l.hoa || 0) > +s.hoa) return false;
-    if (s.year && l.year < +s.year) return false;
+    if (s.year && !(l.year >= +s.year)) return false;
     if (s.laundry && l.laundry !== "In unit") return false;
     if (s.garage && !/garage/i.test(l.parking)) return false;
     if (s.stepfree && !l.amenities.some((a) => /step-free/i.test(a))) return false;
@@ -74,10 +74,10 @@
 
   const sorters = {
     new: (a, b) => b.n - a.n,
-    "price-asc": (a, b) => a.price - b.price,
-    "price-desc": (a, b) => b.price - a.price,
-    avail: (a, b) => a.available.localeCompare(b.available),
-    size: (a, b) => b.sqft - a.sqft,
+    "price-asc": (a, b) => (a.price ?? Infinity) - (b.price ?? Infinity),
+    "price-desc": (a, b) => (b.price ?? -1) - (a.price ?? -1),
+    avail: (a, b) => (a.available || "9999").localeCompare(b.available || "9999"),
+    size: (a, b) => (b.sqft || 0) - (a.sqft || 0),
   };
 
   function chips(s) {
@@ -128,7 +128,7 @@
     markers.forEach((m) => m.remove());
     markers = matched.filter(located).map((l) => window.SiteMap.pin(map, l.lng, l.lat,
       mode === "rent" ? money(l.price) : "$" + Math.round(l.price / 1000) + "K",
-      `/listing/?id=${l.id}`, `${l.address}, ${money(l.price)}`));
+      homeLink(l), `${l.address}, ${money(l.price)}`));
   }
 
   // Frame every matching home, unless the visitor has chosen a map area.
@@ -158,7 +158,9 @@
 
   function run() {
     const s = state();
-    matched = window.LISTINGS.filter((l) => matches(l, s)).sort(sorters[s.sort] || sorters.new);
+    // The buying side also shows homes for rent whose owners are selling them, at their sale price.
+    const pool = mode === "sale" ? window.LISTINGS.filter((l) => l.mode === "sale").concat(window.LISTINGS.filter((l) => l.forSale && l.ask).map(asSale)) : window.LISTINGS;
+    matched = pool.filter((l) => matches(l, s)).sort(sorters[s.sort] || sorters.new);
     const found = matched.filter(inArea);
     list.innerHTML = found.length ? found.map(card).join("") : area && matched.length ?
       `<div class="empty"><h2 style="font-size:1.25rem">No homes in this part of the map</h2><p class="muted">Zoom out or move the map to see more homes.</p><p style="margin-top:1rem"><button class="btn btn-outline btn-sm" type="button" data-show-all>Show all ${matched.length} ${matched.length === 1 ? "home" : "homes"}</button></p></div>` :

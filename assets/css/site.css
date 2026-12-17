@@ -356,6 +356,10 @@ a.card:hover { border-color: var(--color-border-hover); transform: translateY(-1
   .gallery .lead-ph { grid-row: 1 / 3; aspect-ratio: auto; }
 }
 @media (max-width: 47.99rem) { .gallery .ph:not(.lead-ph) { display: none; } }
+.ph > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.ph.has-img::after { display: none; }
+@media (min-width: 48rem) { .gallery.gallery-single { grid-template-columns: 1fr; grid-template-rows: 1fr; } .gallery.gallery-single .lead-ph { grid-row: auto; } }
+.gallery.gallery-single .ph:not(.lead-ph) { display: none; }
 .gallery-actions { position: absolute; right: 0.75rem; bottom: 0.75rem; display: flex; gap: 0.5rem; flex-wrap: wrap; justify-content: flex-end; z-index: 2; }
 .gallery-actions .btn { background: rgb(255 255 255 / 0.95); color: var(--color-text); border-color: var(--color-border); }
 .gallery-chips { position: absolute; left: 0.75rem; top: 0.75rem; display: flex; gap: 0.375rem; z-index: 2; }

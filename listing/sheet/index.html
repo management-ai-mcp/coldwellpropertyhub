@@ -10,9 +10,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="/assets/css/site.css?v=e3490ad463">
+<link rel="stylesheet" href="/assets/css/site.css?v=6be7a248f9">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<script src="/assets/js/site.js?v=d5ecb9c64d" defer></script>
+<script src="/assets/js/site.js?v=6044fe6190" defer></script>
 <!-- /@head -->
 <title>Property sheet | Coldwell Banker Properties</title>
 <meta name="robots" content="noindex">
@@ -54,10 +54,10 @@
   <p class="small muted no-print" style="margin-bottom:1.5rem">Save as PDF opens your browser's print window. Choose "Save as PDF" as the printer to keep a copy.</p>
   <div id="sheet"><p>Loading…</p></div>
 </main>
-<script src="/assets/js/listings-data.js?v=6509ae4739"></script>
+<script src="/assets/js/listings-data.js?v=d08beb7ac6"></script>
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const { icon, money, fmtDate, esc } = window.Site;
+  const { icon, money, fmtDate, esc, photoUrl, cover } = window.Site;
   const id = new URLSearchParams(location.search).get("id");
   const l = (window.LISTINGS || []).find((x) => x.id === id);
   const root = document.getElementById("sheet");
@@ -69,13 +69,14 @@ document.addEventListener("DOMContentLoaded", () => {
   document.getElementById("back-link").href = `/listing/?id=${l.id}`;
   const rooms = ["Front exterior", "Living room", "Kitchen", "Primary bedroom", "Bathroom", "Second bedroom", "Back yard"];
   const tones = ["t1", "t2", "t3", "t4"];
-  const facts = [["Home type", l.typeLabel], ["Bedrooms", l.beds === 0 ? "Studio" : l.beds], ["Bathrooms", l.baths], ["Size", l.sqft.toLocaleString("en-US") + " sq ft"], ["Year built", l.year], ["Parking", l.parking], ["Laundry", l.laundry], ["Heating and cooling", `${l.heating}, ${l.cooling}`]];
+  const facts = [["Home type", l.typeLabel], ["Bedrooms", l.beds === 0 ? "Studio" : l.beds], ["Bathrooms", l.baths], ["Size", l.sqft ? l.sqft.toLocaleString("en-US") + " sq ft" : ""], ["Year built", l.year], ["Parking", l.parking], ["Laundry", l.laundry], ["Heating and cooling", l.heating ? `${l.heating}, ${l.cooling}` : ""]];
   if (rent) facts.push(["Available", fmtDate(l.available).replace("Available ", "")], ["Lease length", l.leaseTerm], ["Pets", l.pets.note], ["Utilities", l.utilities]);
   const costs = rent
     ? [["Monthly rent", money(l.price)], ["Security deposit (refundable)", money(l.deposit)], ["Application fee", "None"], ["Due before you get the keys", money(l.price + l.deposit)]]
     : [["List price", money(l.price)], ["Homeowners association fee", l.hoa ? money(l.hoa) + "/mo" : "None"], ["Property tax (last year)", money(l.tax) + "/yr"]];
-  const tours = [l.tour3d ? "3D tour" : "", l.video ? "video tour" : "", "floor plan"].filter(Boolean).join(", ");
-  const row = ([k, v]) => `<tr><th scope="row">${k}</th><td>${esc(v)}</td></tr>`;
+  const tours = [l.tour3d ? "3D tour" : "", l.video ? "video tour" : "", l.floorplan || !l.forSale ? "floor plan" : ""].filter(Boolean).join(", ") || "details";
+  const row = ([k, v]) => v == null || v === "" ? "" : `<tr><th scope="row">${k}</th><td>${esc(v)}</td></tr>`;
+  const pics = l.photos ? Array.from({ length: Math.min(l.photos, 6) }, (_, i) => photoUrl(l, i)) : cover(l) ? [cover(l)] : [];
   root.innerHTML = `
     <div class="sheet-head">
       <div>
@@ -85,17 +86,18 @@ document.addEventListener("DOMContentLoaded", () => {
       </div>
       <div style="text-align:right"><span class="wordmark" style="align-items:flex-end"><span class="wm-top">Coldwell Banker</span><span class="wm-sub">Properties</span></span><p class="small muted">info@coldwellpropertyhub.com<br>1855 Gateway Blvd, Ste 670, Concord, CA 94520</p></div>
     </div>
-    <div class="sheet-photos">${rooms.slice(0, 6).map((r, i) => `<div class="ph ${tones[i % 4]}" data-label="${r}">${icon("camera")}</div>`).join("")}</div>
-    <p class="small muted" style="margin-top:.4rem">${l.photos} photos online. Take the ${tours} at the listing link below.</p>
+    <div class="sheet-photos"${pics.length === 1 ? ' style="grid-template-columns:1fr"' : ""}>${pics.length ? pics.map((src) => `<div class="ph has-img"><img src="${src}" alt=""></div>`).join("") : rooms.slice(0, 6).map((r, i) => `<div class="ph ${tones[i % 4]}" data-label="${r}">${icon("camera")}</div>`).join("")}</div>
+    <p class="small muted" style="margin-top:.4rem">${l.photos ? l.photos + " photos online. " : ""}Take the ${tours} at the listing link below.</p>
+    ${l.forSale ? '<p class="small muted">Also listed for sale. If it sells before you sign a lease, we tell you right away.</p>' : ""}
     <section><h2>About this home</h2><p style="font-size:.95rem">${esc(l.description)}</p></section>
     <div class="sheet-cols">
       <section><h2>Facts</h2><table><tbody>${facts.map(row).join("")}</tbody></table></section>
       <section><h2>${rent ? "Rent, deposit and fees" : "Price and monthly costs"}</h2><table><tbody>${costs.map(row).join("")}</tbody></table>
         ${rent ? '<p class="small muted" style="margin-top:.5rem">Move-in funds are paid in full before you get the keys.</p>' : ""}
-        <h2>Features and amenities</h2><ul>${l.amenities.map((a) => `<li>${esc(a)}</li>`).join("")}</ul>
+        ${l.amenities.length ? `<h2>Features and amenities</h2><ul>${l.amenities.map((a) => `<li>${esc(a)}</li>`).join("")}</ul>` : ""}
       </section>
     </div>
-    <section><h2>Floor plan</h2><div class="ph plan t3" data-label="Floor plan with room sizes">${icon("plan", "icon icon-lg")}</div></section>
+    ${l.floorplan || !l.forSale ? `<section><h2>Floor plan</h2><div class="ph plan t3" data-label="Floor plan with room sizes">${icon("plan", "icon icon-lg")}</div></section>` : ""}
     <section class="sheet-foot">
       <p><strong>${{ pm: "Managed by", owner: "Listed by the owner", broker: "Listed by" }[l.lister.kind]} ${esc(l.lister.name)}</strong>, ${esc(l.lister.license)}.</p>
       <p>Full listing, 3D tour and application: ${esc(url)}. Check this listing is real at ${esc(location.origin)}/verify/ with ID ${l.id}.</p>
