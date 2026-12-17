@@ -106,7 +106,7 @@
     "deposit_cents": 510000,
     "beds": 3,
     "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
-    "for_sale": true,
+    "for_sale": false,
     "ask_cents": 146950000
   },
   {
@@ -306,7 +306,7 @@
     "deposit_cents": 212500,
     "beds": 2,
     "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
-    "for_sale": true,
+    "for_sale": false,
     "ask_cents": 55000000
   },
   {
@@ -326,7 +326,7 @@
     "deposit_cents": 257500,
     "beds": 3,
     "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
-    "for_sale": true,
+    "for_sale": false,
     "ask_cents": 33990000
   },
   {
@@ -336,7 +336,7 @@
     "deposit_cents": 240000,
     "beds": 3,
     "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
-    "for_sale": true,
+    "for_sale": false,
     "ask_cents": 35000000
   },
   {
@@ -556,7 +556,7 @@
     "deposit_cents": 212500,
     "beds": 3,
     "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
-    "for_sale": true,
+    "for_sale": false,
     "ask_cents": 45990000
   },
   {
@@ -656,7 +656,7 @@
     "deposit_cents": 190000,
     "beds": 3,
     "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
-    "for_sale": true,
+    "for_sale": false,
     "ask_cents": 29990000
   },
   {
@@ -846,7 +846,7 @@
     "deposit_cents": 317500,
     "beds": 3,
     "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
-    "for_sale": true,
+    "for_sale": false,
     "ask_cents": 59000000
   },
   {
@@ -856,7 +856,7 @@
     "deposit_cents": 352500,
     "beds": 3,
     "pets": "Up to 2 pets (dogs up to 50 lb), unless the owner agrees otherwise in writing.",
-    "for_sale": true,
+    "for_sale": false,
     "ask_cents": 63300000
   },
   {
