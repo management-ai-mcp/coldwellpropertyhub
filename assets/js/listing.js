@@ -175,10 +175,10 @@
       <li><strong>Get pre-approved</strong><span class="muted">A lender letter makes your offer stronger.</span></li>
       <li><strong>Make an offer through a licensed agent</strong><span class="muted">Your agent or the listing agent prepares the written offer.</span></li>
     </ol>`;
-  // Point "Set up utilities" at the city's guide when there is one; otherwise it stays on the list of guides.
+  // Point "Set up utilities" at the city's guide, else the state's guide; with neither it stays on the list of guides.
   const guideLink = $("#how-to-apply [data-utility-guide]");
   if (guideLink) fetch("/assets/data/utility-guides.json").then((r) => r.json()).then((rows) => {
-    const guide = rows.find((g) => g.city === l.city && g.state === l.state);
+    const guide = rows.find((g) => g.city === l.city && g.state === l.state) || rows.find((g) => !g.city && g.state === l.state);
     if (guide) guideLink.href = guide.url;
   }).catch(() => {});
   $$("#how-to-apply .faq-item button").forEach((btn) => btn.addEventListener("click", () => {

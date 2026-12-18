@@ -38,5 +38,110 @@
     "city": "San Jose",
     "state": "CA",
     "url": "/utilities/san-jose-ca/"
+  },
+  {
+    "city": "Roxbury",
+    "state": "NY",
+    "url": "/utilities/roxbury-ny/"
+  },
+  {
+    "city": "Cape Coral",
+    "state": "FL",
+    "url": "/utilities/cape-coral-fl/"
+  },
+  {
+    "city": "Jacksonville",
+    "state": "FL",
+    "url": "/utilities/jacksonville-fl/"
+  },
+  {
+    "city": "Orlando",
+    "state": "FL",
+    "url": "/utilities/orlando-fl/"
+  },
+  {
+    "city": "Naperville",
+    "state": "IL",
+    "url": "/utilities/naperville-il/"
+  },
+  {
+    "city": "Durham",
+    "state": "NC",
+    "url": "/utilities/durham-nc/"
+  },
+  {
+    "city": "Fayetteville",
+    "state": "NC",
+    "url": "/utilities/fayetteville-nc/"
+  },
+  {
+    "city": "Wake Forest",
+    "state": "NC",
+    "url": "/utilities/wake-forest-nc/"
+  },
+  {
+    "city": "Winston-Salem",
+    "state": "NC",
+    "url": "/utilities/winston-salem-nc/"
+  },
+  {
+    "city": "Gainesville",
+    "state": "GA",
+    "url": "/utilities/gainesville-ga/"
+  },
+  {
+    "city": "Moultrie",
+    "state": "GA",
+    "url": "/utilities/moultrie-ga/"
+  },
+  {
+    "city": "Statesboro",
+    "state": "GA",
+    "url": "/utilities/statesboro-ga/"
+  },
+  {
+    "city": null,
+    "state": "FL",
+    "url": "/utilities/florida/"
+  },
+  {
+    "city": null,
+    "state": "GA",
+    "url": "/utilities/georgia/"
+  },
+  {
+    "city": null,
+    "state": "IL",
+    "url": "/utilities/illinois/"
+  },
+  {
+    "city": null,
+    "state": "NJ",
+    "url": "/utilities/new-jersey/"
+  },
+  {
+    "city": null,
+    "state": "NY",
+    "url": "/utilities/new-york/"
+  },
+  {
+    "city": null,
+    "state": "NC",
+    "url": "/utilities/north-carolina/"
+  },
+  {
+    "city": null,
+    "state": "OH",
+    "url": "/utilities/ohio/"
+  },
+  {
+    "city": null,
+    "state": "PA",
+    "url": "/utilities/pennsylvania/"
+  },
+  {
+    "city": null,
+    "state": "TX",
+    "url": "/utilities/texas/"
   }
 ]
